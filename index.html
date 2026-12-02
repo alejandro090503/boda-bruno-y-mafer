@@ -3412,6 +3412,37 @@ html[data-theme=negro] .loc-card,html[data-theme=negro] .story-card,html[data-th
 html[data-theme=negro] input,html[data-theme=negro] select,html[data-theme=negro] textarea{background:#2E292A !important;color:#F1ECE6 !important;border-color:rgba(232,224,214,.3) !important}
 html[data-theme=negro] .itl-ic img{filter:invert(1) grayscale(1) brightness(1.2)}
 html[data-theme=negro] .btn,html[data-theme=negro] .gr-btn{background:transparent !important;color:#F1ECE6 !important}
+
+/* ═════════ FOTOS A DESLIZAR (demo blackline): una a la vez, flechas y puntos, de B/N a color ═════════ */
+#fotos.sw{padding-bottom:56px}
+.sw-wrap{position:relative;margin:30px 28px 0}
+.sw-wrap::before,.sw-wrap::after{content:'';position:absolute;width:34px;height:34px;border:0 solid var(--ln,#65534A);z-index:3;pointer-events:none}
+.sw-wrap::before{top:-9px;right:-9px;border-top-width:1px;border-right-width:1px}
+.sw-wrap::after{bottom:-9px;left:-9px;border-bottom-width:1px;border-left-width:1px}
+.sw-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.sw-track::-webkit-scrollbar{display:none}
+.sw-sl{flex:0 0 100%;margin:0;scroll-snap-align:center;aspect-ratio:4/5;overflow:hidden}
+.sw-sl img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);transition:filter 1.6s ease .15s}
+.sw-sl.on img{filter:grayscale(0)}
+.sw-ar{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border:1px solid rgba(255,255,255,.7);background:rgba(20,20,20,.18);color:#fff;font:400 16px/1 var(--f-sans);display:grid;place-items:center;padding:0;cursor:pointer;z-index:4}
+.sw-prev{left:8px}.sw-next{right:8px}
+.sw-dots{display:flex;justify-content:center;gap:7px;margin-top:22px}
+.sw-dots i{width:7px;height:7px;border:1px solid var(--ln,#65534A);transition:background .3s}
+.sw-dots i.on{background:var(--ln,#65534A)}
+@media (prefers-reduced-motion:reduce){.sw-sl img{filter:none}}
+
+/* ═════════ RAYITAS EXTRA: itinerario, dress code, subrayado de títulos, contornos del regalo y del sobre ═════════ */
+.itl-txt{position:relative;padding:10px 12px !important}
+.ttl-ul{display:block;width:64px;height:1px;margin:10px auto 0;background:var(--ln,#65534A);transform:scaleX(0);transition:transform 1.2s cubic-bezier(.65,0,.25,1) .2s}
+.ttl-ul.ln-on{transform:scaleX(1)}
+.ln-dash::before,.ln-dash::after{transition:transform 1.1s cubic-bezier(.65,0,.25,1) .15s !important}
+.ln-dash::before{transform:scaleX(0) !important;transform-origin:right center !important}
+.ln-dash::after{transform:scaleX(0) !important;transform-origin:left center !important}
+.ln-dash.ln-on::before,.ln-dash.ln-on::after{transform:scaleX(1) !important}
+.bm-figs::before{transform:scaleY(0);transform-origin:top center;transition:transform 1.4s cubic-bezier(.65,0,.25,1) .2s}
+.bm-figs.ln-on::before{transform:scaleY(1)}
+.ln-svg [data-ln]{transition:stroke-dashoffset 1.8s cubic-bezier(.65,0,.25,1)}
+@media (prefers-reduced-motion:reduce){.ttl-ul,.ln-dash::before,.ln-dash::after,.bm-figs::before{transform:none !important}}
 </style>
 </head>
 <body>
@@ -3807,24 +3838,21 @@ html[data-theme=negro] .btn,html[data-theme=negro] .gr-btn{background:transparen
 
 
 <!-- ═══════════════ GALERÍA ═══════════════ -->
-<section id="fotos" class="c3">
+<section id="fotos" class="sw">
   <span class="lbl">Nosotros</span>
   <h2 class="ttl">Nuestras fotos</h2>
   <div class="gline"></div>
-  <div class="c3-scene" id="c3Scene">
-    <div class="c3-ring" id="c3Ring">
-      <div class="c3-card"><img data-src="fotos/foto02.jpg" alt="Bruno y Mafer · foto 1" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto02.jpg')"></span></div>
-      <div class="c3-card"><img data-src="fotos/foto12.jpg" alt="Bruno y Mafer · foto 2" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto12.jpg')"></span></div>
-      <div class="c3-card"><img data-src="fotos/foto04.jpg" alt="Bruno y Mafer · foto 3" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto04.jpg')"></span></div>
-      <div class="c3-card"><img data-src="fotos/foto08.jpg" alt="Bruno y Mafer · foto 4" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto08.jpg')"></span></div>
-      <div class="c3-card"><img data-src="fotos/foto03.jpg" alt="Bruno y Mafer · foto 5" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto03.jpg')"></span></div>
-      <div class="c3-card"><img data-src="fotos/foto07.jpg" alt="Bruno y Mafer · foto 6" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto07.jpg')"></span></div>
-      <div class="c3-card"><img data-src="pareja.jpg" alt="Bruno y Mafer · foto 7" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('pareja.jpg')"></span></div>
-      <div class="c3-card"><img data-src="fotos/foto06.jpg" alt="Bruno y Mafer · foto 8" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto06.jpg')"></span></div>
+  <div class="sw-wrap">
+    <div class="sw-track" id="swTrack" aria-label="Fotos de Bruno y Mafer">
+      <figure class="sw-sl"><img src="fotos/foto12.jpg" alt="Bruno y Mafer · foto 1" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto04.jpg" alt="Bruno y Mafer · foto 2" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto08.jpg" alt="Bruno y Mafer · foto 3" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto06.jpg" alt="Bruno y Mafer · foto 4" decoding="async"></figure>
     </div>
+    <button class="sw-ar sw-prev" type="button" aria-label="Foto anterior">&larr;</button>
+    <button class="sw-ar sw-next" type="button" aria-label="Foto siguiente">&rarr;</button>
   </div>
-  <p class="c3-hint">Desliza para girar</p>
-  <div class="c3-lb" id="c3Lb" hidden><img alt=""><button type="button" class="c3-lb-x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="sw-dots" id="swDots" aria-hidden="true"></div>
 </section>
 
 
@@ -6191,62 +6219,6 @@ function initPadrinos(){
 })();
 
 
-/* CARRUSEL 3D · giro continuo, arrastre con inercia que retoma el giro, pausa fuera de pantalla, foto grande al tocar */
-(function(){
-  var scene = document.getElementById('c3Scene'), ring = document.getElementById('c3Ring');
-  if(!scene || !ring) return;
-  var cards = [].slice.call(ring.querySelectorAll('.c3-card')), N = cards.length;
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var R = 260, rot = 0, vel = 0, drag = false, x0 = 0, lastX = 0, moved = 0, visible = false, raf = null, idleUntil = 0, loaded = false;
-  function load(){ if(loaded) return; loaded = true; cards.forEach(function(c){ var i = c.querySelector('img'); if(i.dataset.src) i.src = i.dataset.src; }); }
-  function layout(){
-    var w = scene.getBoundingClientRect().width || 360;
-    var cw = Math.max(120, Math.min(190, w * 0.44)), ch = Math.round(cw * 1.38);
-    R = Math.round((cw/2) / Math.tan(Math.PI / N)) + 18;
-    scene.style.perspective = Math.round(R * 3) + 'px';
-    cards.forEach(function(c, i){
-      c.style.width = cw + 'px'; c.style.height = ch + 'px';
-      c.style.marginLeft = (-cw/2) + 'px'; c.style.marginTop = (-ch/2) + 'px';
-      c.style.transform = 'rotateY(' + (360/N*i) + 'deg) translateZ(' + R + 'px)';
-    });
-    paint();
-  }
-  function paint(){ ring.style.transform = 'translateZ(' + (-R) + 'px) rotateY(' + rot.toFixed(2) + 'deg)'; }
-  function loop(){
-    raf = null;
-    if(!visible) return;
-    if(!drag){
-      if(Math.abs(vel) > .02){ rot += vel; vel *= .95; }
-      else if(!reduce && performance.now() > idleUntil){ rot -= .16; }
-    }
-    paint();
-    raf = requestAnimationFrame(loop);
-  }
-  function start(){ if(!raf) raf = requestAnimationFrame(loop); }
-  function down(x){ drag = true; x0 = lastX = x; moved = 0; vel = 0; scene.classList.add('drag'); }
-  function move(x){ if(!drag) return; var dx = x - lastX; lastX = x; moved += Math.abs(dx); rot += dx * .32; vel = dx * .32; paint(); }
-  function up(){ if(!drag) return; drag = false; scene.classList.remove('drag'); idleUntil = performance.now() + 1800; }
-  scene.addEventListener('pointerdown', function(e){ down(e.clientX); });
-  addEventListener('pointermove', function(e){ move(e.clientX); });
-  addEventListener('pointerup', up); addEventListener('pointercancel', up);
-  scene.addEventListener('touchstart', function(e){ down(e.touches[0].clientX); }, {passive:true});
-  scene.addEventListener('touchmove', function(e){ move(e.touches[0].clientX); }, {passive:true});
-  scene.addEventListener('touchend', up);
-  /* foto grande (se abre en click para que el mismo toque no la cierre) */
-  var lb = document.getElementById('c3Lb');
-  if(lb){
-    if(lb.parentNode !== document.body) document.body.appendChild(lb);
-    var lbImg = lb.querySelector('img');
-    cards.forEach(function(c){ c.addEventListener('click', function(){ if(moved > 6) return; lbImg.src = c.querySelector('img').src; lb.hidden = false; }); });
-    lb.addEventListener('click', function(e){ if(e.target !== lbImg) lb.hidden = true; });
-  }
-  addEventListener('resize', layout);
-  layout();
-  new IntersectionObserver(function(es){
-    visible = es[0].isIntersecting;
-    if(visible){ load(); layout(); start(); }
-  }, {rootMargin:'300px 0px'}).observe(scene);
-})();
 
 
 /* MESA DE REGALOS · caja + confeti + tarjetas (de boda-paola-e-ivan) */
@@ -6340,6 +6312,54 @@ function initPadrinos(){
   bt.addEventListener('click', function(e){ e.stopPropagation(); var o = pk.classList.toggle('open'); bt.setAttribute('aria-expanded', o); });
   pk.querySelectorAll('[data-th]').forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-th')); pk.classList.remove('open'); bt.setAttribute('aria-expanded', false); }); });
   document.addEventListener('click', function(){ pk.classList.remove('open'); });
+})();
+</script>
+
+<script>
+/* FOTOS A DESLIZAR · flechas, puntos y paso de B/N a color en la foto visible */
+(function(){
+  var tr=document.getElementById('swTrack'), dots=document.getElementById('swDots'); if(!tr) return;
+  var sl=[].slice.call(tr.children), cur=-1;
+  sl.forEach(function(){ dots.appendChild(document.createElement('i')); });
+  var ds=[].slice.call(dots.children);
+  function upd(){ var k=Math.round(tr.scrollLeft/tr.clientWidth); if(k===cur) return; cur=k;
+    ds.forEach(function(d,j){ d.classList.toggle('on',j===k); }); if(seen) sl[k]&&sl[k].classList.add('on'); }
+  function go(k){ k=(k+sl.length)%sl.length; tr.scrollTo({left:k*tr.clientWidth,behavior:'smooth'}); }
+  var seen=false;
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true});
+  tr.parentNode.querySelector('.sw-prev').addEventListener('click',function(){ go(cur-1); });
+  tr.parentNode.querySelector('.sw-next').addEventListener('click',function(){ go(cur+1); });
+  new IntersectionObserver(function(es){ if(es[0].isIntersecting && !seen){ seen=true; sl[Math.max(cur,0)].classList.add('on'); } },{threshold:.35}).observe(tr);
+  upd();
+})();
+</script>
+
+<script>
+/* RAYITAS EXTRA */
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, els=[];
+  document.querySelectorAll('.itl-txt').forEach(function(el){
+    var l=document.createElement('span'); l.className='lnx'; l.setAttribute('aria-hidden','true'); l.innerHTML='<i></i><i></i>'; el.appendChild(l); els.push(el);
+  });
+  document.querySelectorAll('section > .ttl').forEach(function(t){
+    var u=document.createElement('span'); u.className='ttl-ul'; u.setAttribute('aria-hidden','true'); t.insertAdjacentElement('afterend',u); els.push(u);
+  });
+  document.querySelectorAll('.pa-dc-sub').forEach(function(el){ el.classList.add('ln-dash'); els.push(el); });
+  var fg=document.querySelector('.bm-figs'); if(fg) els.push(fg);
+  document.querySelectorAll('#giftbox svg, #paEnv svg').forEach(function(svg){
+    svg.classList.add('ln-svg');
+    svg.querySelectorAll('[stroke]').forEach(function(sh){
+      if(sh.getAttribute('stroke')==='none' || !sh.getTotalLength) return;
+      var L=Math.ceil(sh.getTotalLength()); if(!L) return;
+      sh.setAttribute('data-ln',''); sh.style.strokeDasharray=L; sh.style.strokeDashoffset=reduce?0:L;
+    });
+    els.push(svg);
+  });
+  function on(el){ el.classList.add('ln-on'); el.querySelectorAll && el.querySelectorAll('[data-ln]').forEach(function(sh){ sh.style.strokeDashoffset=0; }); }
+  if(reduce || !('IntersectionObserver' in window)){ els.forEach(on); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ on(e.target); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -12% 0px'});
+  els.forEach(function(el){ io.observe(el); });
+  setTimeout(function(){ els.forEach(on); },30000);
 })();
 </script>
 </body>
