@@ -3222,20 +3222,6 @@ body::before{content:'';position:fixed;inset:0;z-index:-5;pointer-events:none;
 .js-fade{opacity:0;transition:opacity .9s ease}
 .js-fade.in{opacity:1}
 
-/* ═════════ GALERÍA EN DIAGONAL (21st.dev #31 premium) · neutra: papel crema, sin oro, sin marcos ni viñeta ═════════ */
-#fotos.dg{height:260vh;position:relative;padding:0 !important;background:transparent}
-.dg-st{position:sticky;top:0;height:100svh;overflow:hidden;perspective:1100px}
-.dg-rig{position:absolute;left:50%;top:50%;width:1100px;margin-left:-550px;transform-style:preserve-3d;display:grid;gap:14px;will-change:transform}
-.dg-rw{display:flex;gap:14px;will-change:transform}
-.dg-c{flex:none;width:230px;aspect-ratio:3/4;position:relative;border-radius:4px;overflow:hidden;background:#E7DED3;box-shadow:0 22px 34px -24px rgba(70,85,66,.45)}
-.dg-rw.w .dg-c{aspect-ratio:4/3;width:280px}
-.dg-c img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06)}
-.dg-c::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:soft-light;
-  background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 48%,transparent 60%) 0 0/300% 100% no-repeat;background-position:var(--sw,140%) 0}
-.dg-c i{position:absolute;inset:0;z-index:2;background:#F4EFE9;pointer-events:none}
-.dg-ttl{position:absolute;left:0;right:0;top:9%;z-index:6;text-align:center;pointer-events:none}
-.dg-ttl .ttl{margin-top:6px}
-@media (prefers-reduced-motion:reduce){#fotos.dg{height:auto}.dg-st{position:relative;height:100svh}}
 
 /* 2-dic: junta hero→Nuestra historia difuminada (velo papel, sin línea) */
 #hero{background:#F4EFE9}
@@ -3243,6 +3229,112 @@ body::before{content:'';position:fixed;inset:0;z-index:-5;pointer-events:none;
 #hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;z-index:1;pointer-events:none;
   background:linear-gradient(to bottom,rgba(244,239,233,0) 0%,rgba(244,239,233,.55) 45%,rgba(244,239,233,.92) 78%,#F4EFE9 100%)}
 #story .ink-bg{-webkit-mask:linear-gradient(transparent 0,#000 220px,#000 calc(100% - 150px),transparent);mask:linear-gradient(transparent 0,#000 220px,#000 calc(100% - 150px),transparent)}
+
+/* ═════════ HERO · foto + nombres ═════════ */
+#hero.hx{display:block !important;min-height:0 !important;padding:0 0 56px !important;background:#F4EFE9 !important;text-align:center;overflow:hidden}
+#hero.hx::before,#hero.hx::after{display:none !important}
+.hx-photo{position:relative;height:74svh;min-height:430px;max-height:780px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
+.hx-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 32%;transform-origin:50% 40%}
+.hx-txt{position:relative;margin-top:-28px;padding:0 20px}
+.hx-we{margin:0;font-family:'Lato',sans-serif;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#65534A}
+.hx-names{margin:10px 0 0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(44px,13.5vw,64px);line-height:1.05;color:#2F3A2C;letter-spacing:.01em}
+.hx-amp{color:#8A7469;font-size:.72em;padding:0 .08em}
+
+/* ═════════ CUENTA REGRESIVA · minimalista ═════════ */
+#countdown .cd-ring-svg,#countdown .cd-rotor,#countdown .cd-ripple,#countdown .cd-dot{display:none !important}
+#countdown .cd-ring-grid{display:grid !important;grid-template-columns:repeat(4,1fr) !important;gap:0 !important;max-width:360px;margin:30px auto 0 !important;
+  border-top:1px solid #BFC4B3;border-bottom:1px solid #BFC4B3;padding:18px 0}
+#countdown .cd-ring-item{position:relative;width:auto !important;height:auto !important;aspect-ratio:auto !important;background:none !important;box-shadow:none !important;border:0 !important;animation:none !important;transform:none !important}
+#countdown .cd-ring-item::after,#countdown .cd-ring-item::before{content:none !important;display:none !important;animation:none !important}
+#countdown .cd-ring-item + .cd-ring-item::before{content:'' !important;display:block !important;position:absolute;inset:auto;left:0;top:14%;bottom:14%;width:1px;background:#BFC4B3 !important;border:0 !important;border-radius:0 !important;transform:none !important;opacity:1 !important}
+#countdown .cd-ring-center{position:static !important;inset:auto !important;display:flex;flex-direction:column;align-items:center;gap:6px;transform:none !important}
+#countdown .cd-num{font-family:'Cormorant Garamond',serif !important;font-size:40px !important;line-height:1 !important;color:#2F3A2C !important;text-shadow:none !important;animation:none !important}
+#countdown .cd-ring-lbl{font-family:'Lato',sans-serif !important;font-size:9.5px !important;letter-spacing:.24em !important;text-transform:uppercase;color:#65534A !important}
+
+/* ═════════ ITINERARIO · línea central que se estira (referencia del cliente) ═════════ */
+.itl{position:relative;max-width:380px;margin:26px auto 0;padding:8px 0 14px}
+.itl-line{position:absolute;left:50%;top:0;bottom:0;width:1px;margin-left:-.5px;background:#65534A;transform-origin:50% 0;transform:scaleY(1)}
+.itl-row{position:relative;display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;min-height:96px}
+.itl-txt{text-align:right;padding-right:6px}
+.itl-r .itl-txt{grid-column:3;grid-row:1;text-align:left;padding:0 0 0 6px}
+.itl-ic{grid-column:3;grid-row:1;justify-self:start;padding-left:12px;color:#65534A}
+.itl-r .itl-ic{grid-column:1;justify-self:end;padding:0 12px 0 0}
+.itl-tick{grid-column:2;grid-row:1;justify-self:center;width:34px;height:1px;background:#65534A;transform-origin:50% 50%}
+.itl-ic svg,.itl-ic img{display:block;width:46px;height:46px}
+.itl-ev{margin:0;font-family:'Lato',sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#2F3A2C;line-height:1.5}
+.itl-t{margin:4px 0 0;font-family:'Cormorant Garamond',serif;font-size:21px;color:#465542}
+/* animación: solo cuando JS lo arma (sin JS todo queda visible) */
+.itl.armed .itl-line{transform:scaleY(var(--grow,0))}
+.itl.armed .itl-tick{transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.itl.armed .itl-txt,.itl.armed .itl-ic{opacity:0;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.itl.armed .itl-l .itl-txt,.itl.armed .itl-r .itl-ic{transform:translateX(-14px)}
+.itl.armed .itl-r .itl-txt,.itl.armed .itl-l .itl-ic{transform:translateX(14px)}
+.itl.armed .itl-row.on .itl-tick{transform:scaleX(1)}
+.itl.armed .itl-row.on .itl-txt,.itl.armed .itl-row.on .itl-ic{opacity:1;transform:none;transition-delay:.25s}
+@media (prefers-reduced-motion:reduce){.itl.armed .itl-line{transform:none}.itl.armed .itl-tick,.itl.armed .itl-txt,.itl.armed .itl-ic{opacity:1;transform:none;transition:none}}
+
+/* ═════════ CARRUSEL 3D · giro automático, arrastre con inercia, reflejo de espejo ═════════ */
+#fotos.c3{position:relative;padding:70px 0 60px !important;text-align:center;overflow:hidden}
+.c3-scene{position:relative;width:100%;height:440px;margin:26px auto 0;perspective:1100px;touch-action:pan-y;cursor:grab}
+.c3-scene.drag{cursor:grabbing}
+.c3-ring{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.c3-card{position:absolute;left:50%;top:38%;transform-style:preserve-3d;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.c3-card img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px;background:#E7DED3;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.c3-refl{position:absolute;left:0;right:0;top:100%;height:55%;margin-top:6px;border-radius:6px;pointer-events:none;
+  background:var(--img) center bottom/cover no-repeat;transform:scaleY(-1);opacity:.32;
+  -webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.9),transparent 75%);mask-image:linear-gradient(to top,rgba(0,0,0,.9),transparent 75%)}
+.c3-hint{margin:6px 0 0;font-family:'Lato',sans-serif;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#65534A}
+.c3-lb{position:fixed;inset:0;z-index:100001;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(36,40,34,.82)}
+.c3-lb[hidden]{display:none !important}
+.c3-lb img{max-width:100%;max-height:86vh;border-radius:6px}
+.c3-lb-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#F4EFE9;color:#2F3A2C;display:flex;align-items:center;justify-content:center}
+.c3-lb-x svg{width:18px;height:18px}
+
+/* ═════════ MESA DE REGALOS · regalo que se abre (de boda-paola-e-ivan) ═════════ */
+.gx-sub{max-width:340px;margin:18px auto 0;font-family:'Cormorant Garamond',serif;font-size:19px;line-height:1.55;color:#26302A;text-align:center}
+.giftbox-stage{position:relative;margin:34px auto 0;max-width:560px;min-height:250px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.giftbox{position:relative;width:170px;cursor:pointer;background:none;border:none;padding:0;transition:transform .45s cubic-bezier(.2,.7,.2,1);-webkit-tap-highlight-color:transparent;touch-action:manipulation;animation:gxFloat 4.6s ease-in-out infinite}
+@keyframes gxFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.giftbox.is-open{pointer-events:none;animation:none}
+.giftbox svg{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 28px rgba(70,85,66,.22))}
+.giftbox-lid{transform-origin:50% 100%;transition:transform .6s cubic-bezier(.34,1.4,.5,1),opacity .55s ease}
+.giftbox.is-open .giftbox-lid{transform:translateY(-52px) rotate(-14deg);opacity:0}
+.giftbox-cta{display:block;margin-top:18px;font-family:'Lato',sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#65534A;animation:giftPulse 2.6s ease-in-out infinite;transition:opacity .4s}
+@keyframes giftPulse{0%,100%{opacity:.55}50%{opacity:1}}
+.giftbox-cta.is-hidden{opacity:0;animation:none}
+#confetti-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.gift-backdrop{position:fixed;top:0;right:0;bottom:0;left:0;height:100vh;height:100dvh;z-index:100000;background:rgba(36,40,34,.55);
+  opacity:0;pointer-events:none;transition:opacity .45s ease;display:flex;align-items:center;justify-content:center;padding:16px}
+.gift-backdrop.is-open{opacity:1;pointer-events:auto}
+body.gift-locked{overflow:hidden;overscroll-behavior:none}
+.gift-reveal{position:relative;width:100%;max-width:440px;max-height:calc(100dvh - 32px);overflow-y:auto;background:#F4EFE9;border:1px solid #BFC4B3;border-radius:8px;
+  padding:38px 0 26px;box-shadow:0 30px 80px rgba(20,24,18,.35);opacity:0;transform:translateY(26px) scale(.94);transition:opacity .5s ease,transform .55s cubic-bezier(.2,.7,.2,1)}
+.gift-backdrop.is-open .gift-reveal{opacity:1;transform:none}
+.gift-reveal-eyebrow{font-family:'Lato',sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#65534A;margin-bottom:4px;text-align:center}
+.gift-close{position:absolute;top:10px;right:10px;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid #BFC4B3;background:#F4EFE9;color:#2F3A2C;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.gift-close svg{width:16px;height:16px}
+.gr-viewport{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;outline:none;position:relative}
+.gr-viewport::-webkit-scrollbar{display:none}
+.gr-track{display:flex;min-width:100%}
+.gr-slide{flex:0 0 100%;width:100%;min-width:100%;scroll-snap-align:center;scroll-snap-stop:always;padding:20px 24px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.gr-logo{height:48px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.gr-logo img{max-height:46px;max-width:190px;width:auto;height:auto;display:block;-webkit-user-drag:none}
+.gr-title{font-family:'Cormorant Garamond',serif;font-size:26px;color:#2F3A2C;margin-bottom:6px}
+.gr-desc{font-family:'Cormorant Garamond',serif;font-size:18px;line-height:1.55;color:#26302A;margin-bottom:20px}
+.gr-desc b{color:#2F3A2C}
+.gr-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 30px;border:1px solid #2F3A2C;border-radius:50px;font-family:'Lato',sans-serif;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#2F3A2C;text-decoration:none}
+.gr-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
+.gr-arrow{width:44px;height:44px;border-radius:50%;border:1px solid #BFC4B3;background:transparent;color:#65534A;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.gr-arrow svg{width:16px;height:16px}
+.gr-arrow:disabled{opacity:.32;cursor:default}
+.gr-dots{display:flex;gap:10px}
+.gr-dot{width:8px;height:8px;border-radius:50%;border:1px solid #65534A;background:transparent;padding:0;cursor:pointer}
+.gr-dot.is-active{background:#65534A}
+.gr-hint{font-family:'Lato',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#65534A;margin-top:14px;text-align:center}
+.gx-sob-lbl{margin:46px 0 0;font-family:'Lato',sans-serif;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:#6B5226;text-align:center}
+.pa-env-title{font-family:'Cormorant Garamond',serif !important;font-size:26px !important;color:#2F3A2C !important}
+@media (prefers-reduced-motion:reduce){.giftbox,.giftbox-cta{animation:none}}
 </style>
 </head>
 <body>
@@ -3331,49 +3423,11 @@ body::before{content:'';position:fixed;inset:0;z-index:-5;pointer-events:none;
 
 
 <!-- ═══════════════ 1. HERO ════════════════════════════ -->
-<section id="hero">
-  <div class="h-bg" id="heroBg">
-    <i class="hero-drift" id="heroPic" style="background-image:url('botanica2.webp')"></i>
-  </div>
-  <div class="h-ov"></div>
-
-
-
-  <div class="h-cnt" id="hCnt">
-    <p class="h-we" id="hWe">Nos casamos</p>
-
-    <div class="h-div" id="hDiv">
-      <span class="h-div-dot">✦ · ✦</span>
-    </div>
-
-    <div class="h-name-wrap">
-      <span class="h-name-wind-line"></span>
-      <div class="h-clip"><span class="h-name h-name-wind" id="hN1">Bruno</span></div>
-      <span class="h-name-wind-line"></span>
-    </div>
-    <div class="h-amp-clip"><span class="h-amp" id="hAmp">&amp;</span></div>
-    <div class="h-name-wrap">
-      <span class="h-name-wind-line"></span>
-      <div class="h-clip"><span class="h-name h-name-wind" id="hN2">Mafer</span></div>
-      <span class="h-name-wind-line"></span>
-    </div>
-
-    <div class="gline" style="margin-top:28px" id="hLine"></div>
-
-    <div class="h-date-wrap" id="hDate">
-      <p class="h-date">Sábado · 27 · Febrero · 2027</p>
-      <p class="h-city">Guadalajara · Jalisco</p>
-    </div>
-
-    <div class="h-para" id="hPara" hidden>
-      <span class="h-para-lbl">Esta invitación es para</span>
-      <p class="h-para-name" id="hParaName"></p>
-    </div>
-  </div>
-
-  <div class="h-scroll" id="hScroll">
-    <div class="h-scroll-line"></div>
-    <span>Desliza</span>
+<section id="hero" class="hx">
+  <div class="hx-photo"><img src="fotos/foto02.jpg" alt="Bruno y Mafer" id="heroPic" width="900" height="1350" fetchpriority="high"></div>
+  <div class="hx-txt">
+    <p class="hx-we" id="hWe">Nos casamos</p>
+    <h1 class="hx-names"><span id="hN1">Bruno</span> <span class="hx-amp" id="hAmp">&amp;</span> <span id="hN2">Mafer</span></h1>
   </div>
 </section>
 
@@ -3522,50 +3576,37 @@ body::before{content:'';position:fixed;inset:0;z-index:-5;pointer-events:none;
   <h2 class="ttl">Itinerario</h2>
   <div class="gline"></div>
   <p class="tl-lugar">Todo sera en el mismo lugar &nbsp;–&nbsp; La Macarena Salón Boutique</p>
-  <div class="timeline" id="tlWrap">
-    <svg class="tl-svg" id="tlSvg" preserveAspectRatio="none" aria-hidden="true">
-      <defs>
-        <linearGradient id="tlGrad" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%"   stop-color="#334030"/>
-          <stop offset="14%"  stop-color="#465542"/>
-          <stop offset="34%"  stop-color="#7A665C"/>
-          <stop offset="50%"  stop-color="#F2EAE1"/>
-          <stop offset="66%"  stop-color="#7A665C"/>
-          <stop offset="86%"  stop-color="#465542"/>
-          <stop offset="100%" stop-color="#334030"/>
-        </linearGradient>
-      </defs>
-      <path class="tl-svg-bg"   id="tlPathBg"/>
-      <path class="tl-svg-halo" id="tlPathHalo"/>
-      <path class="tl-svg-beam" id="tlPathBeam"/>
-      <path class="tl-svg-path" id="tlPath"/>
-      <path class="tl-svg-core" id="tlPathCore"/>
-    </svg>
-    <div class="tl-pearl" id="tlPearl" aria-hidden="true"></div>
-
-    <div class="tl-row" data-side="left">
-      <div class="tl-orn"></div><div class="tl-pulse"></div><div class="tl-dot"></div>
-      <div class="tl-row-inner"><span class="tl-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M9.5 4.2L11 6l1.5-1.8"/></svg></span><p class="tl-t">6:00 PM</p><p class="tl-ev">Ceremonia Civil</p></div>
+  <div class="itl" id="itl">
+    <span class="itl-line" id="itlLine" aria-hidden="true"></span>
+    <div class="itl-row itl-l">
+      <div class="itl-txt"><p class="itl-ev">Ceremonia Civil</p><p class="itl-t">6:00 PM</p></div>
+      <span class="itl-tick" aria-hidden="true"></span>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/ceremonia.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M9.5 4.2L11 6l1.5-1.8"/></svg></div>
     </div>
-    <div class="tl-row" data-side="right">
-      <div class="tl-orn"></div><div class="tl-pulse"></div><div class="tl-dot"></div>
-      <div class="tl-row-inner"><span class="tl-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M12 11v11"/><path d="m19 3-7 8-7-8Z"/></svg></span><p class="tl-t">7:00 PM</p><p class="tl-ev">Coctel</p></div>
+    <div class="itl-row itl-r">
+      <div class="itl-txt"><p class="itl-ev">Coctel</p><p class="itl-t">7:00 PM</p></div>
+      <span class="itl-tick" aria-hidden="true"></span>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/coctel.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M12 11v11"/><path d="m19 3-7 8-7-8Z"/></svg></div>
     </div>
-    <div class="tl-row" data-side="left">
-      <div class="tl-orn"></div><div class="tl-pulse"></div><div class="tl-dot"></div>
-      <div class="tl-row-inner"><span class="tl-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><p class="tl-t">8:15 PM</p><p class="tl-ev">Primer Baile</p></div>
+    <div class="itl-row itl-l">
+      <div class="itl-txt"><p class="itl-ev">Primer Baile</p><p class="itl-t">8:15 PM</p></div>
+      <span class="itl-tick" aria-hidden="true"></span>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/baile.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
     </div>
-    <div class="tl-row" data-side="right">
-      <div class="tl-orn"></div><div class="tl-pulse"></div><div class="tl-dot"></div>
-      <div class="tl-row-inner"><span class="tl-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span><p class="tl-t">8:30 PM</p><p class="tl-ev">Cena</p></div>
+    <div class="itl-row itl-r">
+      <div class="itl-txt"><p class="itl-ev">Cena</p><p class="itl-t">8:30 PM</p></div>
+      <span class="itl-tick" aria-hidden="true"></span>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/cena.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
     </div>
-    <div class="tl-row" data-side="left">
-      <div class="tl-orn"></div><div class="tl-pulse"></div><div class="tl-dot"></div>
-      <div class="tl-row-inner"><span class="tl-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><p class="tl-t">9:30 PM</p><p class="tl-ev">Party Time</p></div>
+    <div class="itl-row itl-l">
+      <div class="itl-txt"><p class="itl-ev">Party Time</p><p class="itl-t">9:30 PM</p></div>
+      <span class="itl-tick" aria-hidden="true"></span>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/fiesta.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
     </div>
-    <div class="tl-row" data-side="right">
-      <div class="tl-orn"></div><div class="tl-pulse"></div><div class="tl-dot"></div>
-      <div class="tl-row-inner"><span class="tl-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span><p class="tl-t">2:00 AM</p><p class="tl-ev">Fin</p></div>
+    <div class="itl-row itl-r">
+      <div class="itl-txt"><p class="itl-ev">Fin</p><p class="itl-t">2:00 AM</p></div>
+      <span class="itl-tick" aria-hidden="true"></span>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/fin.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></div>
     </div>
   </div>
 </section>
@@ -3676,38 +3717,126 @@ body::before{content:'';position:fixed;inset:0;z-index:-5;pointer-events:none;
 
 
 <!-- ═══════════════ GALERÍA ═══════════════ -->
-<section id="fotos" class="dg">
-  <div class="dg-st">
-    <div class="dg-rig" id="dgRig" aria-label="Fotos de Bruno y Mafer" role="img"></div>
-    <div class="dg-ttl" id="dgTtl"><span class="lbl">Nosotros</span><h2 class="ttl">Nuestras fotos</h2></div>
+<section id="fotos" class="c3">
+  <span class="lbl">Nosotros</span>
+  <h2 class="ttl">Nuestras fotos</h2>
+  <div class="gline"></div>
+  <div class="c3-scene" id="c3Scene">
+    <div class="c3-ring" id="c3Ring">
+      <div class="c3-card"><img data-src="fotos/foto02.jpg" alt="Bruno y Mafer · foto 1" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto02.jpg')"></span></div>
+      <div class="c3-card"><img data-src="fotos/foto12.jpg" alt="Bruno y Mafer · foto 2" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto12.jpg')"></span></div>
+      <div class="c3-card"><img data-src="fotos/foto04.jpg" alt="Bruno y Mafer · foto 3" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto04.jpg')"></span></div>
+      <div class="c3-card"><img data-src="fotos/foto08.jpg" alt="Bruno y Mafer · foto 4" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto08.jpg')"></span></div>
+      <div class="c3-card"><img data-src="fotos/foto03.jpg" alt="Bruno y Mafer · foto 5" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto03.jpg')"></span></div>
+      <div class="c3-card"><img data-src="fotos/foto07.jpg" alt="Bruno y Mafer · foto 6" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto07.jpg')"></span></div>
+      <div class="c3-card"><img data-src="pareja.jpg" alt="Bruno y Mafer · foto 7" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('pareja.jpg')"></span></div>
+      <div class="c3-card"><img data-src="fotos/foto06.jpg" alt="Bruno y Mafer · foto 8" draggable="false"><span class="c3-refl" aria-hidden="true" style="--img:url('fotos/foto06.jpg')"></span></div>
+    </div>
   </div>
+  <p class="c3-hint">Desliza para girar</p>
+  <div class="c3-lb" id="c3Lb" hidden><img alt=""><button type="button" class="c3-lb-x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 </section>
 
 
 <!-- ═══════════════ 9. MESA DE REGALOS ═══════════════ -->
 <section id="gifts" class="pa-gf">
+  <div class="pa-gf-rain" id="paGfRain" aria-hidden="true"></div>
 
   <div class="pa-gf-stage">
     <span class="lbl">Con cariño</span>
     <h2 class="ttl">Mesa de regalos</h2>
     <div class="gline"></div>
+    <p class="gx-sub">Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.</p>
 
-    <div class="pa-gf-plain">
-      <p class="pa-env-title">Tu presencia es nuestro regalo</p>
-      <p class="pa-env-desc">Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.</p>
+    <div class="giftbox-stage">
+      <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+      <div>
+        <button class="giftbox" id="giftbox" type="button" aria-label="Abrir la mesa de regalos" aria-expanded="false" aria-controls="gift-reveal">
+          <svg viewBox="0 0 200 190" fill="none" aria-hidden="true">
+            <rect x="26" y="72" width="148" height="104" rx="4" fill="#8A9887"/>
+            <rect x="26" y="72" width="148" height="104" rx="4" fill="url(#gbShade)"/>
+            <rect x="88" y="72" width="24" height="104" fill="#EDE1D3"/>
+            <rect x="26" y="112" width="148" height="15" fill="#EDE1D3"/>
+            <rect x="26.7" y="72.7" width="146.6" height="102.6" rx="3.3" stroke="#65534A" stroke-width="1.2"/>
+            <g class="giftbox-lid">
+              <rect x="16" y="54" width="168" height="26" rx="4" fill="#A9B298"/>
+              <rect x="16.7" y="54.7" width="166.6" height="24.6" rx="3.3" stroke="#65534A" stroke-width="1.2"/>
+              <rect x="88" y="54" width="24" height="26" fill="#EDE1D3"/>
+              <path d="M100 54 C100 40 84 26 70 32 C58 37 62 52 78 54 Z" fill="#EDE1D3" stroke="#65534A" stroke-width="1.1"/>
+              <path d="M100 54 C100 40 116 26 130 32 C142 37 138 52 122 54 Z" fill="#EDE1D3" stroke="#65534A" stroke-width="1.1"/>
+              <circle cx="100" cy="52" r="8" fill="#F4EFE9" stroke="#65534A" stroke-width="1.1"/>
+            </g>
+            <defs>
+              <linearGradient id="gbShade" x1="26" y1="72" x2="174" y2="176" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </button>
+        <span class="giftbox-cta" id="giftbox-cta">Toca el regalo</span>
+      </div>
     </div>
 
-    <a class="gf-card gf-amazon sheen pa-gf-amz" href="https://www.amazon.com.mx/wedding/share/bm2027" target="_blank" rel="noopener">
-      <div class="gf-card-top"><div class="gf-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></div><p class="gf-ttl">Mesa de regalos Amazon</p></div>
-      <span class="gf-go">Ver mesa de regalos</span>
-    </a>
-    <a class="gf-card gf-amazon sheen pa-gf-amz pa-gf-liv" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60063818" target="_blank" rel="noopener">
-      <div class="gf-card-top"><div class="gf-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 016 0"/></svg></div><p class="gf-ttl">Mesa de regalos Liverpool</p></div>
-      <span class="gf-go">Ver mesa de regalos</span>
-    </a>
-    <div class="gf-card sheen pa-gf-amz pa-gf-liv pa-gf-sob" style="cursor:default;max-width:340px;margin-left:auto;margin-right:auto">
-      <div class="gf-card-top"><div class="gf-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><p class="gf-ttl">Lluvia de sobres</p></div>
-      <p class="pa-gf-sob-t">Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.</p>
+    <div class="gift-backdrop" id="gift-backdrop" role="dialog" aria-modal="true" aria-label="Mesa de regalos">
+      <div class="gift-reveal" id="gift-reveal">
+        <button class="gift-close" id="gift-close" type="button" aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+        <div class="gift-reveal-eyebrow">Elige una opción</div>
+        <div class="gr-viewport" id="gr-viewport">
+          <div class="gr-track" id="gr-track">
+            <div class="gr-slide">
+              <div class="gr-logo"><img src="logos/amazon.png" alt="Amazon" width="600" height="181" decoding="async"></div>
+              <div class="gr-title">Mesa de regalos</div>
+              <div class="gr-desc">Lista de regalos en línea<br>Envío directo a los novios</div>
+              <a class="gr-btn" href="https://www.amazon.com.mx/wedding/share/bm2027" target="_blank" rel="noopener">Ver mesa</a>
+            </div>
+            <div class="gr-slide">
+              <div class="gr-logo"><img src="logos/liverpool.png" alt="Liverpool" width="508" height="121" decoding="async"></div>
+              <div class="gr-title">Mesa de regalos</div>
+              <div class="gr-desc">Número de evento <b>60063818</b><br>Envío directo a los novios</div>
+              <a class="gr-btn" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60063818" target="_blank" rel="noopener">Ver mesa</a>
+            </div>
+          </div>
+        </div>
+        <div class="gr-nav">
+          <button class="gr-arrow" id="gr-prev" type="button" aria-label="Opción anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <div class="gr-dots" id="gr-dots"></div>
+          <button class="gr-arrow" id="gr-next" type="button" aria-label="Siguiente opción"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="gr-hint">Desliza para cambiar de opción</div>
+      </div>
+    </div>
+
+    <p class="gx-sob-lbl">Lluvia de sobres</p>
+    <div class="pa-env-wrap" id="paEnvWrap">
+      <button class="pa-env" id="paEnv" type="button" aria-expanded="false" aria-controls="paEnvMsg" aria-label="Sobre de regalos: toca para abrir">
+        <span class="pa-env-body" id="paEnvBody">
+          <svg class="pa-env-svg" viewBox="0 0 260 200" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="paEnvPaper" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#EDE1D3"/><stop offset="100%" stop-color="#F8F4EE"/></linearGradient></defs>
+            <rect x="18" y="52" width="224" height="132" rx="8" fill="url(#paEnvPaper)" stroke="#8A7469" stroke-width="1.4"/>
+            <path d="M18 184 L130 110 L242 184" stroke="rgba(101,83,74,.35)" stroke-width="1.1" fill="none"/>
+          </svg>
+          <span class="pa-env-flap" aria-hidden="true">
+            <svg viewBox="0 0 224 86" preserveAspectRatio="none">
+              <defs><linearGradient id="paEnvFlap" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#E4DACE"/><stop offset="100%" stop-color="#F8F4EE"/></linearGradient></defs>
+              <path d="M0 0 L112 86 L224 0 Z" fill="url(#paEnvFlap)" stroke="#8A7469" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <svg class="pa-env-seal" viewBox="0 0 60 60" aria-hidden="true">
+            <defs><radialGradient id="paSealWax" cx="38%" cy="32%" r="75%"><stop offset="0%" stop-color="#A9B298"/><stop offset="55%" stop-color="#8A9887"/><stop offset="100%" stop-color="#5E6B5B"/></radialGradient></defs>
+            <circle cx="30" cy="30" r="28" fill="url(#paSealWax)"/>
+            <circle cx="30" cy="30" r="21.5" fill="none" stroke="#F4EFE9" stroke-width=".9" opacity=".8"/>
+            <text x="30" y="35.4" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-weight="500" font-size="15" fill="#F4EFE9">B&amp;M</text>
+          </svg>
+        </span>
+      </button>
+      <button class="pa-env-hint" id="paEnvHint" type="button" aria-controls="paEnvMsg">Toca para abrir</button>
+      <div class="pa-env-msg" id="paEnvMsg" aria-live="polite">
+        <p class="pa-env-title">Lluvia de sobres</p>
+        <span class="pa-env-div" aria-hidden="true">&#10022;</span>
+        <p class="pa-env-desc">Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -3912,7 +4041,8 @@ function initEnvelope(){
     if (finished) return; finished = true;
     document.body.classList.remove('env-locked');
     gsap.to(screen, {opacity:0, scale:1.02, duration:.8, ease:'power2.inOut', onComplete(){
-      screen.style.display = 'none';
+      screen.style.setProperty('display', 'none', 'important');
+      screen.style.pointerEvents = 'none';
       bootInvitation();
     }});
   }
@@ -3962,21 +4092,10 @@ window.addEventListener('scroll', () => {
 
 /* ── HERO ANIMATIONS ─────────────────────────────────── */
 function heroAnim() {
-  // Set initial states
-  gsap.set(['#hWe','#hDiv','#hLine','#hDate','#hScroll'], { opacity: 0 });
-  gsap.set(['#hN1','#hN2','#hAmp'], { yPercent: 110 });
-
-  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-  tl
-    .to('#hWe',    { opacity: 1, duration: .7 }, .1)
-    .to('#hDiv',   { opacity: 1, duration: .5 }, .3)
-    .to('#hN1',    { yPercent: 0, duration: 1 }, .45)
-    .to('#hAmp',   { yPercent: 0, duration: .8 }, .7)
-    .to('#hN2',    { yPercent: 0, duration: 1  }, .82)
-    .to('#hLine',  { opacity: .7, duration: .6 }, 1.15)
-    .to('#hDate',  { opacity: 1, duration: .7  }, 1.28)
-    .to('#hScroll',{ opacity: 1, duration: .5  }, 1.7);
-
+  var pic = document.getElementById('heroPic');
+  if (!pic || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.fromTo(pic, { scale: 1.08 }, { scale: 1, duration: 2.4, ease: 'power2.out' });
+  gsap.fromTo('.hx-txt > *', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 1, stagger: .18, delay: .35, ease: 'power3.out', clearProps: 'transform' });
 }
 
 /* ── PARTÍCULAS CON FÍSICA — CAEN · REBOTAN BAJO · SE DESVANECEN ── */
@@ -5836,7 +5955,7 @@ function initPadrinos(){
 <script>
 /* ═════════ IDIOMA · Español / English ═════════ */
 (function(){
-  var EN = {"Recuerdos": "Memories", "Tu presencia lo es todo": "Your presence is everything", "Evento solo para adultos": "Adults-only event", "¿Nos acompañas?": "Will you join us?", "Hospedaje sugerido": "Suggested lodging", "de nuestras familias": "of our families", "Reserva la fecha": "Save the date", "Cuenta regresiva": "Countdown", "Bruno y Mafer": "Bruno and Mafer", "27 · Febrero · 2027": "February · 27 · 2027", "Abrir invitación": "Open invitation", "Menú": "Menu", "Nuestra historia": "Our story", "La celebración": "The celebration", "Itinerario": "Itinerary", "Familias": "Families", "Vestimenta": "Dress code", "Hospedaje": "Lodging", "Fotos": "Photos", "Mesa de regalos": "Gift registry", "Álbum": "Album", "Confirmar asistencia": "Confirm attendance", "Nos casamos": "We are getting married", "Sábado · 27 · Febrero · 2027": "Saturday · February · 27 · 2027", "Guadalajara · Jalisco": "Guadalajara · Jalisco", "Esta invitación es para": "This invitation is for", "Desliza": "Scroll", "Bruno & Mafer": "Bruno & Mafer", "Nuestra": "Our", "historia": "story", "Una de nuestras primeras sesiones juntos": "One of our first photo sessions together", "Con el amor que nos une, queremos compartir contigo el día en que uniremos nuestras vidas.": "With the love that unites us, we want to share with you the day we join our lives.", "Será un honor contar con tu presencia en este nuevo comienzo.": "It will be an honor to have you with us at this new beginning.", "El gran día llega en": "The big day arrives in", "Cuenta": "The", "regresiva": "countdown", "Días": "Days", "Horas": "Hours", "Minutos": "Minutes", "Segundos": "Seconds", "¿Dónde y cuándo?": "Where and when?", "La": "The", "celebración": "celebration", "Ceremonia civil y recepción": "Civil ceremony and reception", "Todo sera en el mismo lugar": "Everything will be at the same place", "Ver ubicación": "View location", "No lo olvides": "Do not forget", "Reserva la": "Save the", "fecha": "date", "Febrero": "February", "Agregar al calendario": "Add to calendar", "El día de la boda": "The wedding day", "Todo sera en el mismo lugar – La Macarena Salón Boutique": "Everything will be at the same place – La Macarena Salón Boutique", "Ceremonia Civil": "Civil Ceremony", "Coctel": "Cocktail", "Primer Baile": "First Dance", "Cena": "Dinner", "Party Time": "Party Time", "Fin": "End", "Con el amor": "With the love", "de nuestras": "of our", "familias": "families", "Padres de la novia": "Bride's parents", "Padres del novio": "Groom's parents", "Nuestros padrinos": "Our godparents", "Por confirmar": "To be confirmed", "Código de vestimenta": "Dress code", "Formal con tenis": "Formal with sneakers", "Caballeros": "Gentlemen", "Ver ideas": "See ideas", "Damas": "Ladies", "Colores a evitar": "Colors to avoid", "Blanco": "White", "Blanco hueso": "Off-white", "El blanco y sus tonos están reservados para la novia. ¡Gracias por tu comprensión!": "White and its shades are reserved for the bride. Thank you for understanding!", "Chaleco y pantalón de vestir": "Vest and dress trousers", "Traje en tono arena": "Sand-colored suit", "Traje oscuro": "Dark suit", "Vestido largo claro": "Light long dress", "Vestido marino": "Navy dress", "Vestido champagne": "Champagne dress", "Para tu estancia": "For your stay", "sugerido": "suggested", "Quédate cerca de la recepción": "Stay close to the reception", "Lista": "List", "Mapa": "Map", "Hotel": "Hotel", "en auto a la recepción": "by car to the reception", "Reservar": "Book", "Cómo llegar": "Directions", "Recepción": "Reception", "Cargando mapa…": "Loading map…", "Toca un número para ver el hotel": "Tap a number to see the hotel", "Usa dos dedos para mover el mapa": "Use two fingers to move the map", "No se pudo cargar el mapa": "The map could not be loaded", "Nosotros": "Us", "Nuestras fotos": "Our photos", "Desliza para ver más": "Swipe to see more", "Con cariño": "With love", "Mesa de": "Gift", "regalos": "registry", "Tu presencia es nuestro regalo": "Your presence is our gift", "Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.": "If you wish to give us a gift, we have set up registries at Amazon and Liverpool, and we will also have an envelope shower.", "Mesa de regalos Amazon": "Amazon gift registry", "Mesa de regalos Liverpool": "Liverpool gift registry", "Ver mesa de regalos": "View gift registry", "Lluvia de sobres": "Envelope shower", "Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.": "If you prefer to give us cash, we will have an envelope shower on our wedding day.", "Comparte tus momentos": "Share your moments", "Álbum de": "Photo", "fotos": "album", "Álbum de fotos": "Photo album", "Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.": "Help us keep every moment: upload the photos you take during the event here.", "Subir mis fotos": "Upload my photos", "El álbum de fotos se habilita el día del evento. Regresa aquí y sube todas tus fotos de la noche.": "The photo album opens on the day of the event. Come back here and upload all your photos from the night.", "Confirmación de asistencia": "RSVP", "¿Nos": "Will you", "acompañas?": "join us?", "Aviso especial": "Special notice", "Evento solo para": "Event for", "adultos": "adults only", "Con todo nuestro cariño hemos pensado esta celebración para adultos. Sabemos que amas a tus pequeños tanto como nosotros, y por eso te regalamos esta noche para disfrutarla con nosotros. Gracias por tu comprensión.": "With all our love we have planned this celebration for adults. We know you love your little ones as much as we do, so we are giving you this night to enjoy with us. Thank you for understanding.", "Tu presencia lo": "Your presence is", "es todo": "everything", "Confírmanos tu asistencia antes del": "Please confirm your attendance before", "8 de enero de 2027": "January 8, 2027", ". Nos hará muy felices saber que estarás con nosotros.": ". We will be so happy to know you will be with us.", "Pases asignados": "Assigned passes", "Sí asistiré": "I will attend", "No podré asistir": "I cannot attend", "Escribe el nombre completo de cada persona": "Write each person's full name", "Modificar mi respuesta": "Edit my response", "Este es tu pase": "This is your pass", "Preséntalo": "Present it", "El día del evento, en la recepción": "On the day of the event, at the reception", "No encontramos tu invitación. Pide a los novios que te envíen tu enlace de nuevo.": "We could not find your invitation. Ask the couple to send you your link again.", "Fecha límite · 8 de enero de 2027": "Deadline · January 8, 2027", "Notas importantes": "Important notes", "El día del evento presenta tu pase en la recepción. Te pedimos de la manera más atenta respetar el número de pases asignados en tu invitación: cada lugar fue reservado con mucho cariño.": "On the day of the event, show your pass at the reception. We kindly ask you to respect the number of passes assigned in your invitation: each seat was reserved with great care.", "En caso de no confirmar asistencia, comprenderemos que no podrás acompañarnos ese día.": "If you do not confirm, we will understand that you will not be able to join us that day.", "Actualizar respuesta": "Update response", "Enviando…": "Sending…", "Fecha límite alcanzada": "Deadline reached", "La fecha para confirmar asistencia ha pasado.": "The date to confirm attendance has passed.", "Para confirmar necesitas abrir el enlace personalizado que te enviamos. Ese enlace lleva tu nombre y tus pases.": "To confirm you need to open the personalized link we sent you. That link carries your name and your passes.", "Por favor indícanos si podrás acompañarnos.": "Please let us know if you will be able to join us.", "Por favor escribe al menos un nombre completo.": "Please write at least one full name.", "Escribe un solo nombre en cada campo. Si vienen más personas, sube el contador y escribe cada nombre en su propio campo.": "Write only one name in each field. If more people are coming, raise the counter and write each name in its own field.", "Sin conexión. Verifica tu internet e inténtalo de nuevo.": "No connection. Check your internet and try again.", "No pudimos identificar tu invitación. Abre el enlace personalizado que te enviamos; ese es el único que registra tu confirmación.": "We could not identify your invitation. Open the personalized link we sent you; it is the only one that records your confirmation.", "Esta invitación ya no está activa. Por favor contacta a los novios para que te envíen un enlace nuevo.": "This invitation is no longer active. Please contact the couple so they can send you a new link.", "Hubo un problema al enviar. Inténtalo de nuevo.": "There was a problem sending. Please try again.", "¡Gracias por confirmar!": "Thank you for confirming!", "Gracias por avisarnos": "Thank you for letting us know", "Lamentamos que no puedas acompañarnos. Te vamos a extrañar.": "We are sorry you cannot join us. We will miss you.", "Usarás todos tus pases": "You will use all your passes", "Tu nombre completo": "Your full name", "Momentos": "Moments", "Algunos de nuestros recuerdos juntos": "Some of our memories together", "Con amor, los novios": "With love, the couple", "Diseño por @elysium.invitaciones": "Design by @elysium.invitaciones", "Pausar música": "Pause music", "Reproducir música": "Play music", "Secciones de la invitación": "Invitation sections", "Cerrar menú": "Close menu", "Jardín de La Macarena Salón Boutique iluminado de noche": "La Macarena Salón Boutique garden lit up at night", "Calendario de febrero de 2027 con el sábado 27 marcado": "February 2027 calendar with Saturday 27 marked", "Ver ideas de vestimenta para caballeros": "See dress ideas for gentlemen", "Ver ideas de vestimenta para damas": "See dress ideas for ladies", "Ver hospedaje como lista o mapa": "View lodging as a list or a map", "Mapa del hotel y la recepción": "Map of the hotel and the reception", "Acercar": "Zoom in", "Alejar": "Zoom out", "Ver todo": "See all", "Cerrar": "Close", "Foto anterior": "Previous photo", "Foto siguiente": "Next photo", "Fotos de Bruno y Mafer": "Photos of Bruno and Mafer", "Beso al atardecer": "Kiss at sunset", "Abrazo en blanco y negro": "Black and white embrace", "Luz de atardecer junto al muro": "Sunset light by the wall", "Bruno y Mafer frente a frente": "Bruno and Mafer face to face", "Código QR del álbum de fotos": "Photo album QR code", "Quitar un pase": "Remove a pass", "Agregar un pase": "Add a pass", "Mafer y Bruno sentados sonriendo": "Mafer and Bruno sitting and smiling", "Frente al portón": "In front of the gate", "Ideas de vestimenta": "Dress ideas", "Anterior": "Previous", "Siguiente": "Next", "Bruno y Mafer caminando de la mano": "Bruno and Mafer walking hand in hand", "Idioma / Language": "Idioma / Language", "Recepción: La Macarena Salón Boutique": "Reception: La Macarena Salón Boutique", "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel": "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel", "Bruno & Mafer · 27 · Febrero · 2027": "Bruno & Mafer · February · 27 · 2027"};
+  var EN = {"Sobre de regalos: toca para cerrar": "Gift envelope: tap to close", "Sobre de regalos: toca para abrir": "Gift envelope: tap to open", "Siguiente opción": "Next option", "Opción anterior": "Previous option", "Abrir la mesa de regalos": "Open the gift registry", "Desliza para girar": "Swipe to spin", "Toca para cerrar": "Tap to close", "Toca para abrir": "Tap to open", "Lista de regalos en línea": "Online gift list", "Envío directo a los novios": "Shipped directly to the couple", "Número de evento": "Event number", "Desliza para cambiar de opción": "Swipe to change option", "Ver mesa": "View registry", "Elige una opción": "Choose an option", "Toca el regalo": "Tap the gift", "Recuerdos": "Memories", "Tu presencia lo es todo": "Your presence is everything", "Evento solo para adultos": "Adults-only event", "¿Nos acompañas?": "Will you join us?", "Hospedaje sugerido": "Suggested lodging", "de nuestras familias": "of our families", "Reserva la fecha": "Save the date", "Cuenta regresiva": "Countdown", "Bruno y Mafer": "Bruno and Mafer", "27 · Febrero · 2027": "February · 27 · 2027", "Abrir invitación": "Open invitation", "Menú": "Menu", "Nuestra historia": "Our story", "La celebración": "The celebration", "Itinerario": "Itinerary", "Familias": "Families", "Vestimenta": "Dress code", "Hospedaje": "Lodging", "Fotos": "Photos", "Mesa de regalos": "Gift registry", "Álbum": "Album", "Confirmar asistencia": "Confirm attendance", "Nos casamos": "We are getting married", "Sábado · 27 · Febrero · 2027": "Saturday · February · 27 · 2027", "Guadalajara · Jalisco": "Guadalajara · Jalisco", "Esta invitación es para": "This invitation is for", "Desliza": "Scroll", "Bruno & Mafer": "Bruno & Mafer", "Nuestra": "Our", "historia": "story", "Una de nuestras primeras sesiones juntos": "One of our first photo sessions together", "Con el amor que nos une, queremos compartir contigo el día en que uniremos nuestras vidas.": "With the love that unites us, we want to share with you the day we join our lives.", "Será un honor contar con tu presencia en este nuevo comienzo.": "It will be an honor to have you with us at this new beginning.", "El gran día llega en": "The big day arrives in", "Cuenta": "The", "regresiva": "countdown", "Días": "Days", "Horas": "Hours", "Minutos": "Minutes", "Segundos": "Seconds", "¿Dónde y cuándo?": "Where and when?", "La": "The", "celebración": "celebration", "Ceremonia civil y recepción": "Civil ceremony and reception", "Todo sera en el mismo lugar": "Everything will be at the same place", "Ver ubicación": "View location", "No lo olvides": "Do not forget", "Reserva la": "Save the", "fecha": "date", "Febrero": "February", "Agregar al calendario": "Add to calendar", "El día de la boda": "The wedding day", "Todo sera en el mismo lugar – La Macarena Salón Boutique": "Everything will be at the same place – La Macarena Salón Boutique", "Ceremonia Civil": "Civil Ceremony", "Coctel": "Cocktail", "Primer Baile": "First Dance", "Cena": "Dinner", "Party Time": "Party Time", "Fin": "End", "Con el amor": "With the love", "de nuestras": "of our", "familias": "families", "Padres de la novia": "Bride's parents", "Padres del novio": "Groom's parents", "Nuestros padrinos": "Our godparents", "Por confirmar": "To be confirmed", "Código de vestimenta": "Dress code", "Formal con tenis": "Formal with sneakers", "Caballeros": "Gentlemen", "Ver ideas": "See ideas", "Damas": "Ladies", "Colores a evitar": "Colors to avoid", "Blanco": "White", "Blanco hueso": "Off-white", "El blanco y sus tonos están reservados para la novia. ¡Gracias por tu comprensión!": "White and its shades are reserved for the bride. Thank you for understanding!", "Chaleco y pantalón de vestir": "Vest and dress trousers", "Traje en tono arena": "Sand-colored suit", "Traje oscuro": "Dark suit", "Vestido largo claro": "Light long dress", "Vestido marino": "Navy dress", "Vestido champagne": "Champagne dress", "Para tu estancia": "For your stay", "sugerido": "suggested", "Quédate cerca de la recepción": "Stay close to the reception", "Lista": "List", "Mapa": "Map", "Hotel": "Hotel", "en auto a la recepción": "by car to the reception", "Reservar": "Book", "Cómo llegar": "Directions", "Recepción": "Reception", "Cargando mapa…": "Loading map…", "Toca un número para ver el hotel": "Tap a number to see the hotel", "Usa dos dedos para mover el mapa": "Use two fingers to move the map", "No se pudo cargar el mapa": "The map could not be loaded", "Nosotros": "Us", "Nuestras fotos": "Our photos", "Desliza para ver más": "Swipe to see more", "Con cariño": "With love", "Mesa de": "Gift", "regalos": "registry", "Tu presencia es nuestro regalo": "Your presence is our gift", "Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.": "If you wish to give us a gift, we have set up registries at Amazon and Liverpool, and we will also have an envelope shower.", "Mesa de regalos Amazon": "Amazon gift registry", "Mesa de regalos Liverpool": "Liverpool gift registry", "Ver mesa de regalos": "View gift registry", "Lluvia de sobres": "Envelope shower", "Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.": "If you prefer to give us cash, we will have an envelope shower on our wedding day.", "Comparte tus momentos": "Share your moments", "Álbum de": "Photo", "fotos": "album", "Álbum de fotos": "Photo album", "Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.": "Help us keep every moment: upload the photos you take during the event here.", "Subir mis fotos": "Upload my photos", "El álbum de fotos se habilita el día del evento. Regresa aquí y sube todas tus fotos de la noche.": "The photo album opens on the day of the event. Come back here and upload all your photos from the night.", "Confirmación de asistencia": "RSVP", "¿Nos": "Will you", "acompañas?": "join us?", "Aviso especial": "Special notice", "Evento solo para": "Event for", "adultos": "adults only", "Con todo nuestro cariño hemos pensado esta celebración para adultos. Sabemos que amas a tus pequeños tanto como nosotros, y por eso te regalamos esta noche para disfrutarla con nosotros. Gracias por tu comprensión.": "With all our love we have planned this celebration for adults. We know you love your little ones as much as we do, so we are giving you this night to enjoy with us. Thank you for understanding.", "Tu presencia lo": "Your presence is", "es todo": "everything", "Confírmanos tu asistencia antes del": "Please confirm your attendance before", "8 de enero de 2027": "January 8, 2027", ". Nos hará muy felices saber que estarás con nosotros.": ". We will be so happy to know you will be with us.", "Pases asignados": "Assigned passes", "Sí asistiré": "I will attend", "No podré asistir": "I cannot attend", "Escribe el nombre completo de cada persona": "Write each person's full name", "Modificar mi respuesta": "Edit my response", "Este es tu pase": "This is your pass", "Preséntalo": "Present it", "El día del evento, en la recepción": "On the day of the event, at the reception", "No encontramos tu invitación. Pide a los novios que te envíen tu enlace de nuevo.": "We could not find your invitation. Ask the couple to send you your link again.", "Fecha límite · 8 de enero de 2027": "Deadline · January 8, 2027", "Notas importantes": "Important notes", "El día del evento presenta tu pase en la recepción. Te pedimos de la manera más atenta respetar el número de pases asignados en tu invitación: cada lugar fue reservado con mucho cariño.": "On the day of the event, show your pass at the reception. We kindly ask you to respect the number of passes assigned in your invitation: each seat was reserved with great care.", "En caso de no confirmar asistencia, comprenderemos que no podrás acompañarnos ese día.": "If you do not confirm, we will understand that you will not be able to join us that day.", "Actualizar respuesta": "Update response", "Enviando…": "Sending…", "Fecha límite alcanzada": "Deadline reached", "La fecha para confirmar asistencia ha pasado.": "The date to confirm attendance has passed.", "Para confirmar necesitas abrir el enlace personalizado que te enviamos. Ese enlace lleva tu nombre y tus pases.": "To confirm you need to open the personalized link we sent you. That link carries your name and your passes.", "Por favor indícanos si podrás acompañarnos.": "Please let us know if you will be able to join us.", "Por favor escribe al menos un nombre completo.": "Please write at least one full name.", "Escribe un solo nombre en cada campo. Si vienen más personas, sube el contador y escribe cada nombre en su propio campo.": "Write only one name in each field. If more people are coming, raise the counter and write each name in its own field.", "Sin conexión. Verifica tu internet e inténtalo de nuevo.": "No connection. Check your internet and try again.", "No pudimos identificar tu invitación. Abre el enlace personalizado que te enviamos; ese es el único que registra tu confirmación.": "We could not identify your invitation. Open the personalized link we sent you; it is the only one that records your confirmation.", "Esta invitación ya no está activa. Por favor contacta a los novios para que te envíen un enlace nuevo.": "This invitation is no longer active. Please contact the couple so they can send you a new link.", "Hubo un problema al enviar. Inténtalo de nuevo.": "There was a problem sending. Please try again.", "¡Gracias por confirmar!": "Thank you for confirming!", "Gracias por avisarnos": "Thank you for letting us know", "Lamentamos que no puedas acompañarnos. Te vamos a extrañar.": "We are sorry you cannot join us. We will miss you.", "Usarás todos tus pases": "You will use all your passes", "Tu nombre completo": "Your full name", "Momentos": "Moments", "Algunos de nuestros recuerdos juntos": "Some of our memories together", "Con amor, los novios": "With love, the couple", "Diseño por @elysium.invitaciones": "Design by @elysium.invitaciones", "Pausar música": "Pause music", "Reproducir música": "Play music", "Secciones de la invitación": "Invitation sections", "Cerrar menú": "Close menu", "Jardín de La Macarena Salón Boutique iluminado de noche": "La Macarena Salón Boutique garden lit up at night", "Calendario de febrero de 2027 con el sábado 27 marcado": "February 2027 calendar with Saturday 27 marked", "Ver ideas de vestimenta para caballeros": "See dress ideas for gentlemen", "Ver ideas de vestimenta para damas": "See dress ideas for ladies", "Ver hospedaje como lista o mapa": "View lodging as a list or a map", "Mapa del hotel y la recepción": "Map of the hotel and the reception", "Acercar": "Zoom in", "Alejar": "Zoom out", "Ver todo": "See all", "Cerrar": "Close", "Foto anterior": "Previous photo", "Foto siguiente": "Next photo", "Fotos de Bruno y Mafer": "Photos of Bruno and Mafer", "Beso al atardecer": "Kiss at sunset", "Abrazo en blanco y negro": "Black and white embrace", "Luz de atardecer junto al muro": "Sunset light by the wall", "Bruno y Mafer frente a frente": "Bruno and Mafer face to face", "Código QR del álbum de fotos": "Photo album QR code", "Quitar un pase": "Remove a pass", "Agregar un pase": "Add a pass", "Mafer y Bruno sentados sonriendo": "Mafer and Bruno sitting and smiling", "Frente al portón": "In front of the gate", "Ideas de vestimenta": "Dress ideas", "Anterior": "Previous", "Siguiente": "Next", "Bruno y Mafer caminando de la mano": "Bruno and Mafer walking hand in hand", "Idioma / Language": "Idioma / Language", "Recepción: La Macarena Salón Boutique": "Reception: La Macarena Salón Boutique", "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel": "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel", "Bruno & Mafer · 27 · Febrero · 2027": "Bruno & Mafer · February · 27 · 2027"};
   var RX = [
     [/^Tienes (\d+) pases reservados\. Aumenta el número de pases que vayas a ocupar\.$/, 'You have $1 passes reserved. Raise the number of passes you will use.'],
     [/^(\d+) de (\d+) pases$/, '$1 of $2 passes'],
@@ -5846,7 +5965,7 @@ function initPadrinos(){
     [/^Elegiste (\d+) pases pero escribiste (\d+) nombres?\. Escribe (?:el nombre que falta|los (\d+) nombres que faltan) o baja el contador a los pases que vas a utilizar\.$/,
       function(m, a, b, c){ return 'You chose ' + a + ' passes but wrote ' + b + ' name' + (b === '1' ? '' : 's') + '. Write ' + (c ? 'the ' + c + ' missing names' : 'the missing name') + ' or lower the counter to the passes you will use.'; }],
     [/^(\d+(?:\.\d+)?) min · (\d+(?:\.\d+)?) km$/, '$1 min · $2 km'],
-    [/^Foto (\d+)$/, 'Photo $1'], [/^Ver idea (\d+)$/, 'See idea $1'],
+    [/^Foto (\d+)$/, 'Photo $1'], [/^Bruno y Mafer · foto (\d+)$/, 'Bruno and Mafer · photo $1'], [/^Opción (\d+)$/, 'Option $1'], [/^Ver idea (\d+)$/, 'See idea $1'],
     [/^(.+) — foto (\d+)$/, '$1 — photo $2'],
     [/^(\d+) min en auto a la iglesia$/, '$1 min by car to the church'],
     [/^(.+?)  ·  (\d+) \/ (\d+)$/, function(m, c, i, t){ return (EN[c] || c) + '  ·  ' + i + ' / ' + t; }]
@@ -5955,48 +6074,145 @@ function initPadrinos(){
 })();
 </script>
 
+
 <script>
-/* GALERÍA EN DIAGONAL · al bajar, las filas se enderezan y se deslizan con inercia; solo transform/opacity */
+/* ITINERARIO · la línea central crece con el scroll y cada momento estira su raya al llegar */
 (function(){
-  var sec = document.getElementById('fotos'), rig = document.getElementById('dgRig'), ttl = document.getElementById('dgTtl');
-  if(!sec || !rig) return;
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var IM = ['fotos/foto02.jpg','fotos/foto12.jpg','fotos/foto04.jpg','fotos/foto08.jpg','fotos/foto03.jpg','fotos/foto07.jpg','pareja.jpg','fotos/foto06.jpg'];
-  var rows = [], cards = [];
-  [['w'],[''],['w']].forEach(function(cfg, r){
-    var rw = document.createElement('div'); rw.className = 'dg-rw ' + cfg[0];
-    for(var k = 0; k < 7; k++){
-      var c = document.createElement('div'); c.className = 'dg-c';
-      var im = document.createElement('img'); im.src = IM[(r*3 + k*5) % IM.length]; im.alt = ''; im.decoding = 'async';
-      var dm = document.createElement('i');
-      c.appendChild(im); c.appendChild(dm); rw.appendChild(c); cards.push({r:r, k:k, c:c, dm:dm});
-    }
-    rig.appendChild(rw); rows.push(rw);
-  });
-  function cl(x){ return Math.max(0, Math.min(1, x)); }
-  function ease(x){ return 1 - Math.pow(1 - x, 3); }
-  function prog(){ var r = sec.getBoundingClientRect(), h = r.height - innerHeight; return h > 0 ? cl(-r.top / h) : 1; }
-  var dP = reduce ? 1 : 0, on = false;
-  function paint(t){
-    var dt = reduce ? 1 : prog(); dP += (dt - dP) * (reduce ? 1 : .09);
-    var q = ease(cl(dP / .78));
-    rig.style.transform = 'translate3d(0,calc(-50% + ' + (-60 + q*60).toFixed(1) + 'px),0) rotateX(' + (16*(1-q)).toFixed(2) + 'deg) rotateZ(' + (-14*(1-q)).toFixed(2) + 'deg) scale(' + (.78 + .22*q).toFixed(3) + ')';
-    rows.forEach(function(rw, i){ var dir = i % 2 ? 1 : -1; rw.style.transform = 'translate3d(' + (dir*(1-dP)*240 + (i % 2 ? -150 : -60)).toFixed(1) + 'px,0,0)'; });
-    cards.forEach(function(o){
-      var depth = o.r === 1 ? 0 : 1, d = Math.abs(o.k - 3) / 3;
-      o.dm.style.opacity = ((depth*.38 + d*.32) * (1 - q*.75)).toFixed(3);
-      if(!reduce) o.c.style.setProperty('--sw', (140 - ((t/40 + o.k*90 + o.r*60) % 520)) + '%');
+  var box = document.getElementById('itl'); if(!box) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var rows = [].slice.call(box.querySelectorAll('.itl-row'));
+  box.classList.add('armed');
+  var ticking = false;
+  function update(){
+    ticking = false;
+    var r = box.getBoundingClientRect(), vh = innerHeight;
+    var g = Math.max(0, Math.min(1, (vh*0.78 - r.top) / r.height));
+    box.style.setProperty('--grow', g.toFixed(4));
+    var reach = r.top + r.height * g;
+    rows.forEach(function(row){
+      var rr = row.getBoundingClientRect();
+      if(rr.top + rr.height/2 <= reach + 2) row.classList.add('on');
     });
-    ttl.style.opacity = 1 - cl(dP / .25);
-    ttl.style.transform = 'translateY(' + (-24 * cl(dP / .25)).toFixed(1) + 'px)';
-    if(on) requestAnimationFrame(paint);
   }
-  paint(0);
-  if(reduce) return;
+  function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+  addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', onScroll);
+  update();
+  setTimeout(function(){ if(box.getBoundingClientRect().top < innerHeight){ /* nada */ } }, 0);
+})();
+
+
+/* CARRUSEL 3D · giro continuo, arrastre con inercia que retoma el giro, pausa fuera de pantalla, foto grande al tocar */
+(function(){
+  var scene = document.getElementById('c3Scene'), ring = document.getElementById('c3Ring');
+  if(!scene || !ring) return;
+  var cards = [].slice.call(ring.querySelectorAll('.c3-card')), N = cards.length;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var R = 260, rot = 0, vel = 0, drag = false, x0 = 0, lastX = 0, moved = 0, visible = false, raf = null, idleUntil = 0, loaded = false;
+  function load(){ if(loaded) return; loaded = true; cards.forEach(function(c){ var i = c.querySelector('img'); if(i.dataset.src) i.src = i.dataset.src; }); }
+  function layout(){
+    var w = scene.getBoundingClientRect().width || 360;
+    var cw = Math.max(120, Math.min(190, w * 0.44)), ch = Math.round(cw * 1.38);
+    R = Math.round((cw/2) / Math.tan(Math.PI / N)) + 18;
+    scene.style.perspective = Math.round(R * 3) + 'px';
+    cards.forEach(function(c, i){
+      c.style.width = cw + 'px'; c.style.height = ch + 'px';
+      c.style.marginLeft = (-cw/2) + 'px'; c.style.marginTop = (-ch/2) + 'px';
+      c.style.transform = 'rotateY(' + (360/N*i) + 'deg) translateZ(' + R + 'px)';
+    });
+    paint();
+  }
+  function paint(){ ring.style.transform = 'translateZ(' + (-R) + 'px) rotateY(' + rot.toFixed(2) + 'deg)'; }
+  function loop(){
+    raf = null;
+    if(!visible) return;
+    if(!drag){
+      if(Math.abs(vel) > .02){ rot += vel; vel *= .95; }
+      else if(!reduce && performance.now() > idleUntil){ rot -= .16; }
+    }
+    paint();
+    raf = requestAnimationFrame(loop);
+  }
+  function start(){ if(!raf) raf = requestAnimationFrame(loop); }
+  function down(x){ drag = true; x0 = lastX = x; moved = 0; vel = 0; scene.classList.add('drag'); }
+  function move(x){ if(!drag) return; var dx = x - lastX; lastX = x; moved += Math.abs(dx); rot += dx * .32; vel = dx * .32; paint(); }
+  function up(){ if(!drag) return; drag = false; scene.classList.remove('drag'); idleUntil = performance.now() + 1800; }
+  scene.addEventListener('pointerdown', function(e){ down(e.clientX); });
+  addEventListener('pointermove', function(e){ move(e.clientX); });
+  addEventListener('pointerup', up); addEventListener('pointercancel', up);
+  scene.addEventListener('touchstart', function(e){ down(e.touches[0].clientX); }, {passive:true});
+  scene.addEventListener('touchmove', function(e){ move(e.touches[0].clientX); }, {passive:true});
+  scene.addEventListener('touchend', up);
+  /* foto grande (se abre en click para que el mismo toque no la cierre) */
+  var lb = document.getElementById('c3Lb');
+  if(lb){
+    if(lb.parentNode !== document.body) document.body.appendChild(lb);
+    var lbImg = lb.querySelector('img');
+    cards.forEach(function(c){ c.addEventListener('click', function(){ if(moved > 6) return; lbImg.src = c.querySelector('img').src; lb.hidden = false; }); });
+    lb.addEventListener('click', function(e){ if(e.target !== lbImg) lb.hidden = true; });
+  }
+  addEventListener('resize', layout);
+  layout();
   new IntersectionObserver(function(es){
-    var v = es[0].isIntersecting;
-    if(v && !on){ on = true; requestAnimationFrame(paint); } else if(!v){ on = false; }
-  }, {rootMargin:'200px 0px'}).observe(sec);
+    visible = es[0].isIntersecting;
+    if(visible){ load(); layout(); start(); }
+  }, {rootMargin:'300px 0px'}).observe(scene);
+})();
+
+
+/* MESA DE REGALOS · caja + confeti + tarjetas (de boda-paola-e-ivan) */
+(function(){
+  var box = document.getElementById('giftbox'), cta = document.getElementById('giftbox-cta'), reveal = document.getElementById('gift-backdrop'),
+      closeB = document.getElementById('gift-close'), track = document.getElementById('gr-track'), viewp = document.getElementById('gr-viewport'),
+      dotsEl = document.getElementById('gr-dots'), canvas = document.getElementById('confetti-canvas');
+  if(!box || !reveal || !track) return;
+  var slides = track.querySelectorAll('.gr-slide'), total = slides.length, idx = 0;
+  for(var i = 0; i < total; i++){ (function(n){ var d = document.createElement('button'); d.type = 'button'; d.className = 'gr-dot' + (n === 0 ? ' is-active' : ''); d.setAttribute('aria-label', 'Opción ' + (n+1)); d.addEventListener('click', function(){ goTo(n); }); dotsEl.appendChild(d); })(i); }
+  var dots = dotsEl.querySelectorAll('.gr-dot'), prevBtn = document.getElementById('gr-prev'), nextBtn = document.getElementById('gr-next');
+  function syncUI(){ for(var k = 0; k < dots.length; k++) dots[k].classList.toggle('is-active', k === idx); prevBtn.disabled = idx === 0; nextBtn.disabled = idx === total - 1; }
+  function goTo(n, behavior){
+    idx = Math.max(0, Math.min(total - 1, n));
+    var target = idx * viewp.clientWidth;
+    try{ viewp.scrollTo({left:target, behavior:behavior || 'smooth'}); }catch(e){ viewp.scrollLeft = target; }
+    setTimeout(function(){ if(Math.abs(viewp.scrollLeft - target) > 4) viewp.scrollLeft = target; }, 420);
+    syncUI();
+  }
+  prevBtn.addEventListener('click', function(){ goTo(idx - 1); });
+  nextBtn.addEventListener('click', function(){ goTo(idx + 1); });
+  var st = null;
+  viewp.addEventListener('scroll', function(){ if(st) clearTimeout(st); st = setTimeout(function(){ var n = Math.round(viewp.scrollLeft / Math.max(1, viewp.clientWidth)); if(n !== idx){ idx = Math.max(0, Math.min(total-1, n)); syncUI(); } }, 90); }, {passive:true});
+  function burst(){
+    if(!canvas || !canvas.getContext) return;
+    var ctx = canvas.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2), stage = canvas.parentElement, W = stage.offsetWidth, H = stage.offsetHeight;
+    canvas.width = W*dpr; canvas.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    var colors = ['#8A9887','#A9B298','#BFC4B3','#DECAB1','#EDE1D3','#65534A'], parts = [], cx = W/2, cy = H/2, n = innerWidth < 520 ? 70 : 110;
+    for(var i = 0; i < n; i++){ var a = (Math.PI*2*i/n) + (i%7)*.11, sp = 3.4 + (i%11)*.62;
+      parts.push({x:cx, y:cy, vx:Math.cos(a)*sp*(.6+(i%5)*.14), vy:Math.sin(a)*sp*(.6+(i%3)*.2) - 3.6, w:5+(i%4)*2.4, h:3+(i%3)*2, rot:(i%360)*.0175, vr:(i%2?1:-1)*(.06+(i%5)*.02), c:colors[i%colors.length]}); }
+    var t0 = null;
+    function frame(ts){ if(t0 === null) t0 = ts; var el = (ts - t0)/1000, life = Math.max(0, 1 - el/2.6), alive = false; ctx.clearRect(0,0,W,H);
+      for(var i = 0; i < parts.length; i++){ var p = parts[i]; p.vy += .14; p.vx *= .992; p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+        if(life > 0 && p.y < H + 40){ alive = true; ctx.save(); ctx.globalAlpha = life; ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.fillStyle = p.c; ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h); ctx.restore(); } }
+      if(alive) requestAnimationFrame(frame); else ctx.clearRect(0,0,W,H); }
+    requestAnimationFrame(frame);
+  }
+  var isOpen = false, savedY = 0;
+  if(reveal.parentElement !== document.body) document.body.appendChild(reveal);
+  function lock(){ savedY = pageYOffset || 0; document.body.style.position = 'fixed'; document.body.style.top = (-savedY) + 'px'; document.body.style.left = '0'; document.body.style.right = '0'; document.body.style.width = '100%'; document.body.classList.add('gift-locked'); }
+  function unlock(){ document.body.classList.remove('gift-locked'); ['position','top','left','right','width'].forEach(function(k){ document.body.style[k] = ''; }); scrollTo(0, savedY); }
+  function openGift(){
+    if(isOpen) return; isOpen = true;
+    box.classList.add('is-open'); box.setAttribute('aria-expanded', 'true'); if(cta) cta.classList.add('is-hidden');
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) burst();
+    setTimeout(function(){ reveal.classList.add('is-open'); lock(); requestAnimationFrame(function(){ goTo(0, 'auto'); }); }, 260);
+  }
+  function closeGift(){
+    if(!isOpen) return; isOpen = false;
+    reveal.classList.remove('is-open'); unlock();
+    setTimeout(function(){ box.classList.remove('is-open'); box.setAttribute('aria-expanded', 'false'); if(cta) cta.classList.remove('is-hidden'); }, 420);
+  }
+  box.addEventListener('click', openGift);
+  closeB.addEventListener('click', closeGift);
+  reveal.addEventListener('click', function(e){ if(e.target === reveal) closeGift(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && isOpen) closeGift(); });
 })();
 </script>
 </body>
