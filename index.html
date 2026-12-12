@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" translate="no">
 <head>
+  <meta name="google" content="notranslate">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="theme-color" content="#EDE1D3">
@@ -13,7 +14,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Nunito+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
 /* ── TOKENS ───────────────────────────────────────────── */
 :root {
@@ -3345,11 +3346,6 @@ p,li,.itl-txt{font-family:var(--f-sans) !important;font-style:normal !important}
 em,i,.ttl em{font-style:normal !important}
 
 /* ═════════ FONDOS ═════════ */
-#countdown{background:url(fondos/fondo1.webp) center bottom/cover no-repeat !important}
-#location{background:url(fondos/fondo2.webp) center top/cover no-repeat !important}
-#itinerary{background:url(fondos/fondo3.webp) center/100% 100% no-repeat !important}
-#dresscode{background:url(fondos/fondo4.webp) center/cover no-repeat !important}
-#rsvp{background:url(fondos/fondo5.webp) center/cover no-repeat !important}
 
 /* ═════════ ICONOS Y DRESS CODE ═════════ */
 .itl-ic img{width:100%;height:100%;object-fit:contain;display:block}
@@ -3420,14 +3416,6 @@ em,i,.ttl em{font-style:normal !important}
 .ln-svg [data-ln]{transition:stroke-dashoffset 1.8s cubic-bezier(.65,0,.25,1)}
 @media (prefers-reduced-motion:reduce){.ttl-ul,.ln-dash::before,.ln-dash::after,.bm-figs::before{transform:none !important}}
 
-/* ═════════ TODA la invitación en Cormorant Garamond: sin negritas, números alineados ═════════ */
-html body,html body *:not(svg):not(path){font-family:'Cormorant Garamond',Georgia,serif !important;font-style:normal !important}
-html body{font-size:17.5px !important;font-weight:500 !important}
-p,li,.itl-txt,.pa-dc-name,.gr-btn,.btn{font-weight:500 !important}
-.ttl,.h-name,.h-amp,.ft-nms,.hx-names,.cv-names,.rsvp-title,.cv-mono{font-weight:400 !important;letter-spacing:.01em !important}
-.lbl,.pa-dc-sub,.tl-t,.hx-we,.cv-date,.giftbox-cta,.lang-btn,.env-tap{font-weight:600 !important;letter-spacing:.2em !important}
-b,strong,h1,h2,h3,h4,h5,h6{font-weight:500 !important}
-.hx-names,.h-name{font-weight:400 !important}
 
 /* ═════════ TEMAS DE COLOR · Salvia (base) · Blanco (marfil y tinta) · Negro (noche y champán) · Oro (champán)
    Paletas restringidas: papel + superficie + texto + títulos + un acento; neutros teñidos hacia el acento.
@@ -3454,11 +3442,6 @@ html[data-theme=blanco] #giftbox [fill="#EDE1D3"]{fill:#F2F0EC}
 html[data-theme=blanco] #giftbox [stroke="#65534A"]{stroke:#3A3630}
 html[data-theme=blanco] .mn-btn,html[data-theme=blanco] .th-btn{background:color-mix(in oklch,#FFFFFF 92%,transparent) !important;color:#1F1C19 !important;border-color:color-mix(in oklch,#3A3630 35%,transparent) !important}
 html[data-theme=blanco] .mn-btn *{color:#1F1C19 !important;stroke:currentColor}
-html[data-theme=blanco] #countdown{background:url(fondos/blanco-fondo1.webp) center bottom/cover no-repeat,var(--ink) !important}
-html[data-theme=blanco] #location{background:url(fondos/blanco-fondo2.webp) center top/cover no-repeat,var(--ink) !important}
-html[data-theme=blanco] #itinerary{background:url(fondos/blanco-fondo3.webp) center/100% 100% no-repeat,var(--ink) !important}
-html[data-theme=blanco] #dresscode{background:url(fondos/blanco-fondo4.webp) center/cover no-repeat,var(--ink) !important}
-html[data-theme=blanco] #rsvp{background:url(fondos/blanco-fondo5.webp) center/cover no-repeat,var(--ink) !important}
 html[data-theme=negro]{--ink:#1C1A18;--ln:#C9B48C;color-scheme:dark}
 html[data-theme=negro] body,html[data-theme=negro] :is(#hero,#story,#countdown,#location,#calendar,#itinerary,#family,#dresscode,#hospedaje,#fotos,#gifts,#album,#rsvp,#recuerdos,#footer){background-color:#1C1A18 !important;color:#DCD3C7 !important}
 html[data-theme=negro] body::before{opacity:0}
@@ -3481,11 +3464,6 @@ html[data-theme=negro] #giftbox [fill="#EDE1D3"]{fill:#2E2A26}
 html[data-theme=negro] #giftbox [stroke="#65534A"]{stroke:#C9B48C}
 html[data-theme=negro] .mn-btn,html[data-theme=negro] .th-btn{background:color-mix(in oklch,#24211E 92%,transparent) !important;color:#F4EEE6 !important;border-color:color-mix(in oklch,#C9B48C 35%,transparent) !important}
 html[data-theme=negro] .mn-btn *{color:#F4EEE6 !important;stroke:currentColor}
-html[data-theme=negro] #countdown{background:url(fondos/negro-fondo1.webp) center bottom/cover no-repeat,var(--ink) !important}
-html[data-theme=negro] #location{background:url(fondos/negro-fondo2.webp) center top/cover no-repeat,var(--ink) !important}
-html[data-theme=negro] #itinerary{background:url(fondos/negro-fondo3.webp) center/100% 100% no-repeat,var(--ink) !important}
-html[data-theme=negro] #dresscode{background:url(fondos/negro-fondo4.webp) center/cover no-repeat,var(--ink) !important}
-html[data-theme=negro] #rsvp{background:url(fondos/negro-fondo5.webp) center/cover no-repeat,var(--ink) !important}
 html[data-theme=negro] .bm-figs .dc-fig img{filter:brightness(.92) contrast(1.05)}
 html[data-theme=negro] .sw-ar{border-color:rgba(246,241,234,.6)}
 html[data-theme=negro] .hx-photo::after{background:linear-gradient(to bottom,transparent 55%,#1C1A18) !important}
@@ -3511,11 +3489,6 @@ html[data-theme=oro] #giftbox [fill="#EDE1D3"]{fill:#F1E4CB}
 html[data-theme=oro] #giftbox [stroke="#65534A"]{stroke:#B89B6A}
 html[data-theme=oro] .mn-btn,html[data-theme=oro] .th-btn{background:color-mix(in oklch,#FFFCF7 92%,transparent) !important;color:#7E6440 !important;border-color:color-mix(in oklch,#B89B6A 35%,transparent) !important}
 html[data-theme=oro] .mn-btn *{color:#7E6440 !important;stroke:currentColor}
-html[data-theme=oro] #countdown{background:url(fondos/oro-fondo1.webp) center bottom/cover no-repeat,var(--ink) !important}
-html[data-theme=oro] #location{background:url(fondos/oro-fondo2.webp) center top/cover no-repeat,var(--ink) !important}
-html[data-theme=oro] #itinerary{background:url(fondos/oro-fondo3.webp) center/100% 100% no-repeat,var(--ink) !important}
-html[data-theme=oro] #dresscode{background:url(fondos/oro-fondo4.webp) center/cover no-repeat,var(--ink) !important}
-html[data-theme=oro] #rsvp{background:url(fondos/oro-fondo5.webp) center/cover no-repeat,var(--ink) !important}
 
 /* menú de color */
 .th-menu{list-style:none;margin:0;padding:12px 8px 8px;position:absolute;bottom:50px;left:0;width:196px;background:rgba(255,253,250,.96);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(101,83,74,.14);border-radius:16px;box-shadow:0 18px 48px rgba(30,26,22,.22);opacity:0;transform:translateY(8px) scale(.98);transform-origin:bottom left;pointer-events:none;transition:opacity .35s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1)}
@@ -3551,6 +3524,55 @@ html[data-theme=oro] .sf-bot{background:linear-gradient(to top,#FBF6EE 0%,#FBF6E
 html[data-theme=oro] #hero::after{background:linear-gradient(#FBF6EE00 0%,#FBF6EE8C 45%,#FBF6EE 100%) !important}
 html[data-theme=negro] #hero .hx-names,html[data-theme=negro] #hero .hx-we,html[data-theme=negro] .loc-city-sub,html[data-theme=negro] #location *{text-shadow:none !important}
 html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=negro] .cd-ring-item::before{background:radial-gradient(circle,rgba(201,180,140,.14) 0%,transparent 70%) !important}
+
+/* ═════════ AJUSTES DEL CLIENTE (11-dic) ═════════ */
+/* tipografía: títulos Bodoni Moda · subtítulos y textos Nunito Sans (parecida a Avenir) · portada y hero en Cormorant */
+:root{--f-serif:'Bodoni Moda','Didot',Georgia,serif;--f-sans:'Nunito Sans','Avenir Next',Avenir,sans-serif}
+html body,html body *:not(svg):not(path){font-family:var(--f-sans) !important;font-style:normal !important;font-weight:400}
+html body{font-size:15.5px !important;line-height:1.65}
+html body :is(.ttl,.loc-name,.rsvp-title,.rsvp-notice-ttl,.gf-ttl,.cal-month,.loc-dual-time,.cd-num,.pa-hs-name,.ft-nms,.ft-nms *,.gr-ttl){font-family:var(--f-serif) !important;font-weight:400 !important;letter-spacing:.005em !important}
+html body :is(#hero,#hero *,#envelope-screen,#envelope-screen *,.cv-mono,.cv-mono *){font-family:'Cormorant Garamond',Georgia,serif !important}
+html body :is(.lbl,.pa-dc-sub,.tl-t,.itl-ev,.loc-dual-type,.fam-col-role,.rsvp-notice-lbl,.cd-lbl,.giftbox-cta,.pa-env-hint,.btn,.gr-btn,.pa-hs-btn){font-weight:600 !important;letter-spacing:.2em !important;text-transform:uppercase;font-size:11px}
+html body :is(.loc-dual-time,.cal-month){text-transform:uppercase}
+html body .ttl{font-size:clamp(30px,9vw,38px) !important;line-height:1.15 !important}
+html body .loc-name{font-size:clamp(22px,6.4vw,27px) !important}
+b,strong{font-weight:600 !important}
+
+/* fondos botánicos: solo arriba o abajo, con fundido, para que nunca tapen letras */
+.bgx{position:absolute;left:0;right:0;pointer-events:none;z-index:0;background:var(--img) center/100% auto no-repeat}
+.bgx.t{top:0;background-position:center top;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.bgx.b{bottom:0;background-position:center bottom;-webkit-mask-image:linear-gradient(to top,#000 55%,transparent);mask-image:linear-gradient(to top,#000 55%,transparent)}
+.bgx-h1{height:200px}.bgx-h2{height:210px}.bgx-h3{height:170px}.bgx-h4{height:260px}.bgx-h5{height:200px}
+:is(#countdown,#location,#itinerary,#dresscode,#rsvp){position:relative;overflow:hidden}
+:is(#countdown,#location,#itinerary,#dresscode,#rsvp) > *:not(.bgx){position:relative;z-index:1}
+#countdown{padding-bottom:210px !important}
+#rsvp{padding-bottom:200px !important}
+#dresscode{padding-bottom:70px !important}
+html{--f1:url(fondos/fondo1.webp);--f2:url(fondos/fondo2.webp);--f4:url(fondos/fondo4.webp);--f5:url(fondos/fondo5.webp)}
+html[data-theme=blanco]{--f1:url(fondos/blanco-fondo1.webp);--f2:url(fondos/blanco-fondo2.webp);--f4:url(fondos/blanco-fondo4.webp);--f5:url(fondos/blanco-fondo5.webp)}
+html[data-theme=negro]{--f1:url(fondos/negro-fondo1.webp);--f2:url(fondos/negro-fondo2.webp);--f4:url(fondos/negro-fondo4.webp);--f5:url(fondos/negro-fondo5.webp)}
+html[data-theme=oro]{--f1:url(fondos/oro-fondo1.webp);--f2:url(fondos/oro-fondo2.webp);--f4:url(fondos/oro-fondo4.webp);--f5:url(fondos/oro-fondo5.webp)}
+
+/* itinerario: sin recuadros, solo letras, dibujos y horas; subtítulo centrado */
+.itl-txt .lnx{display:none !important}
+.itl-txt{padding:0 !important;border:0 !important;background:transparent !important;box-shadow:none !important}
+.tl-lugar{text-align:center !important;margin:6px auto 0 !important;font-size:15px !important}
+
+/* bordes: todos iguales (línea fina, esquinas suaves, sin marco doble ni adornos de esquina) */
+:is(.loc-card,.story-card,.cal-card,.fam-grid,.rsvp-notice,.rsvp-card,.gf-card,.pa-hs-card,.rsvp-pases-display,.rsvp-toggle-btn,.btn){border-radius:6px !important}
+.rsvp-card::before,.loc-photo-wrap::before,.loc-photo-wrap::after,.tejido::before,.tejido::after,.ln-ph::before,.ln-ph::after,.sw-wrap::before,.sw-wrap::after,.gf-card::before,.gf-card::after,.cal-card::before,.cal-card::after,.story-card::before,.story-card::after{display:none !important}
+:is(.loc-card,.story-card,.cal-card,.fam-grid,.rsvp-notice,.rsvp-card,.gf-card,.pa-hs-card){box-shadow:none !important}
+
+.pa-dc-sws.pa-dc-one{display:flex !important;justify-content:center !important;gap:0 !important}
+.pa-dc-sws.pa-dc-one .pa-dc-sw{margin:0 auto !important}
+html[data-theme] #countdown{background-image:none !important}
+html[data-theme=negro] #hospedaje :is(.pa-hs-slide,.pa-hs-track,.pa-hs-sheet,.pa-hs-body,.pa-hs-info,.pa-hs-photo){background:transparent !important}
+html[data-theme=negro] .pa-hs-toggle{background:#2A2623 !important;border-color:rgba(201,180,140,.35) !important}
+html[data-theme] .pa-hs-hotel{background-image:none !important;background-color:transparent !important}
+/* "Toca el regalo" y "Toca para abrir": botón oscuro bien visible */
+html body #gifts :is(#giftbox-cta,#paEnvHint){display:inline-block !important;background:var(--ln,#65534A) !important;color:var(--ink,#F4EFE9) !important;padding:12px 24px !important;border-radius:999px !important;font-size:11px !important;letter-spacing:.22em !important;font-weight:600 !important;cursor:pointer;opacity:1 !important;animation:giftPulse 2.4s ease-in-out infinite;border:0 !important;text-transform:uppercase}
+html body #gifts #paEnvHint{min-height:0;margin-top:16px}
+@media (prefers-reduced-motion:reduce){html body #gifts :is(#giftbox-cta,#paEnvHint){animation:none}}
 </style>
 </head>
 <body>
@@ -3622,16 +3644,16 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
   <button class="mn-x" id="mnX" type="button" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   <span class="mn-rule" aria-hidden="true"></span>
   <ol class="mn-list" id="mnList">
-    <li><a href="#story">Nuestra historia</a></li>
-    <li><a href="#location">La celebración</a></li>
-    <li><a href="#itinerary">Itinerario</a></li>
+    <li><a href="#story">Bienvenida</a></li>
     <li><a href="#family">Familias</a></li>
+    <li><a href="#location">Celebración</a></li>
+    <li><a href="#itinerary">Itinerario</a></li>
     <li><a href="#dresscode">Vestimenta</a></li>
     <li><a href="#hospedaje">Hospedaje</a></li>
+    <li><a href="#rsvp">Confirmar asistencia</a></li>
     <li><a href="#fotos">Fotos</a></li>
     <li><a href="#gifts">Mesa de regalos</a></li>
     <li><a href="#album">Álbum</a></li>
-    <li><a href="#rsvp">Confirmar asistencia</a></li>
   </ol>
   <span class="mn-rule" aria-hidden="true"></span>
   <div class="mn-lang" role="group" aria-label="Idioma / Language"><button type="button" class="lang-btn" data-lang="es">Español</button><button type="button" class="lang-btn" data-lang="en">English</button></div>
@@ -3658,15 +3680,9 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ 1b. NOSOTROS ═════════════════════ -->
 <section id="story">
-  <span class="lbl">Bruno &amp; Mafer</span>
-  <h2 class="ttl">Nuestra historia</h2>
-  <div class="gline"></div>
-
   <figure class="story-photo" id="storyPhoto">
     <div class="story-photo-in"><img src="pareja.jpg" alt="Bruno y Mafer" loading="lazy" width="800" height="1000"></div>
-    <figcaption>Una de nuestras primeras sesiones juntos</figcaption>
   </figure>
 
   <div class="story-card">
@@ -3683,8 +3699,33 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ 2. CUENTA REGRESIVA ══════════════ -->
+<section id="calendar">
+  <span class="lbl">No lo olvides</span>
+  <h2 class="ttl">Reserva la fecha</h2>
+  <div class="gline"></div>
+
+  <div class="cal-card" id="calCard">
+    <p class="cal-month">Febrero <span>2027</span></p>
+    <div class="cal-grid" aria-label="Calendario de febrero de 2027 con el sábado 27 marcado">
+      <span class="cal-dow">L</span><span class="cal-dow">M</span><span class="cal-dow">M</span><span class="cal-dow">J</span><span class="cal-dow">V</span><span class="cal-dow">S</span><span class="cal-dow">D</span>
+      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+      <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+      <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+      <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span class="cal-day-on"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="cal-heart" d="M20 34C9 26 3 20 3 12.5 3 7.4 7 3.6 11.8 3.6c3.4 0 6.3 1.9 8.2 4.9 1.9-3 4.8-4.9 8.2-4.9C33 3.6 37 7.4 37 12.5 37 20 31 26 20 34z"/></svg><b>27</b></span><span>28</span>
+    </div>
+  </div>
+
+  <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+de+Bruno+%26+Mafer&dates=20270228T000000Z/20270228T080000Z&details=Ceremonia+Civil+6:00+PM%2C+Coctel+7:00+PM%2C+Primer+Baile+8:15+PM%2C+Cena+8:30+PM%2C+Party+Time+9:30+PM%2C+Fin+2:00+AM+en+La+Macarena+Sal%C3%B3n+Boutique.&location=La+Macarena+Sal%C3%B3n+Boutique%2C+Av.+Ignacio+L.+Vallarta+6112%2C+Zapopan%2C+Jalisco"
+     target="_blank" rel="noopener" id="calBtn"
+     class="btn btn-olive" style="max-width:310px;margin:26px auto 0;display:flex">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    Agregar al calendario
+  </a>
+</section>
+
+
 <section id="countdown">
+  <div class="bgx b bgx-h1" style="--img:var(--f1)" aria-hidden="true"></div>
   <span class="lbl">El gran día llega en</span>
   <h2 class="ttl">Cuenta regresiva</h2>
   <div class="gline"></div>
@@ -3742,10 +3783,28 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ 3. UBICACIONES ═══════════════════ -->
+<section id="family">
+  <span class="lbl">Con amor</span>
+  <h2 class="ttl">Nuestras Familias</h2>
+  <div class="gline"></div>
+
+  <div class="fam-grid">
+    <div class="fam-col">
+      <span class="fam-col-role">Padres de la novia</span>
+      <p class="fam-col-nms"><span class="fam-n">Patricia Pérez Rodríguez</span><span class="fam-sep">&amp;</span><span class="fam-n">José Fernando López García</span></p>
+    </div>
+    <div class="fam-col">
+      <span class="fam-col-role">Padres del novio</span>
+      <p class="fam-col-nms"><span class="fam-n">María Dolores Gallegos Márquez</span><span class="fam-sep">&amp;</span><span class="fam-n">José Luis Busquets Durá&nbsp;(†)</span></p>
+    </div>
+  </div>
+
+</section>
+
+
 <section id="location">
-  <span class="lbl">¿Dónde y cuándo?</span>
-  <h2 class="ttl">La celebración</h2>
+  <div class="bgx t bgx-h2" style="--img:var(--f2)" aria-hidden="true"></div>
+  <h2 class="ttl">Celebración</h2>
   <div class="gline"></div>
   <p class="loc-city-sub">Guadalajara · Jalisco</p>
 
@@ -3760,7 +3819,6 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
     <div class="loc-photo-wrap tejido">
       <img src="venue-salon.jpg" alt="Jardín de La Macarena Salón Boutique iluminado de noche" loading="lazy" width="560" height="700">
     </div>
-    <p class="loc-photo-cap">Todo sera en el mismo lugar</p>
     <p class="loc-addr">Av. Ignacio L. Vallarta 6112, Ciudad Granja<br>Zapopan, Jalisco</p>
     <a href="https://www.google.com/maps/place/La+Macarena+Sal%C3%B3n+Boutique/@20.6868855,-103.4466649,17z/data=!3m1!4b1!4m6!3m5!1s0x8428aec9495dd6d1:0x6b1cb56b8315ca54!8m2!3d20.6868805!4d-103.44409" target="_blank" rel="noopener" class="btn loc-btn">
       <svg class="pin" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -3770,38 +3828,12 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ 4. CALENDARIO ════════════════════ -->
-<section id="calendar">
-  <span class="lbl">No lo olvides</span>
-  <h2 class="ttl">Reserva la fecha</h2>
-  <div class="gline"></div>
-
-  <div class="cal-card" id="calCard">
-    <p class="cal-month">Febrero <span>2027</span></p>
-    <div class="cal-grid" aria-label="Calendario de febrero de 2027 con el sábado 27 marcado">
-      <span class="cal-dow">L</span><span class="cal-dow">M</span><span class="cal-dow">M</span><span class="cal-dow">J</span><span class="cal-dow">V</span><span class="cal-dow">S</span><span class="cal-dow">D</span>
-      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
-      <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
-      <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
-      <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span class="cal-day-on"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="cal-heart" d="M20 34C9 26 3 20 3 12.5 3 7.4 7 3.6 11.8 3.6c3.4 0 6.3 1.9 8.2 4.9 1.9-3 4.8-4.9 8.2-4.9C33 3.6 37 7.4 37 12.5 37 20 31 26 20 34z"/></svg><b>27</b></span><span>28</span>
-    </div>
-  </div>
-
-  <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+de+Bruno+%26+Mafer&dates=20270228T000000Z/20270228T080000Z&details=Ceremonia+Civil+6:00+PM%2C+Coctel+7:00+PM%2C+Primer+Baile+8:15+PM%2C+Cena+8:30+PM%2C+Party+Time+9:30+PM%2C+Fin+2:00+AM+en+La+Macarena+Sal%C3%B3n+Boutique.&location=La+Macarena+Sal%C3%B3n+Boutique%2C+Av.+Ignacio+L.+Vallarta+6112%2C+Zapopan%2C+Jalisco"
-     target="_blank" rel="noopener" id="calBtn"
-     class="btn btn-olive" style="max-width:310px;margin:26px auto 0;display:flex">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-    Agregar al calendario
-  </a>
-</section>
-
-
-<!-- ═══════════════ 5. ITINERARIO ════════════════════ -->
 <section id="itinerary">
+  <div class="bgx t bgx-h3" style="--img:var(--f5)" aria-hidden="true"></div>
   <span class="lbl">El día de la boda</span>
   <h2 class="ttl">Itinerario</h2>
   <div class="gline"></div>
-  <p class="tl-lugar">Todo sera en el mismo lugar &nbsp;–&nbsp; La Macarena Salón Boutique</p>
+  <p class="tl-lugar">La Macarena Salón Boutique</p>
   <div class="itl" id="itl">
     <span class="itl-line" id="itlLine" aria-hidden="true"></span>
     <div class="itl-row itl-l">
@@ -3838,32 +3870,8 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ 6. FAMILIA ══════════════════════ -->
-<section id="family">
-  <span class="lbl">Con el amor</span>
-  <h2 class="ttl">de nuestras familias</h2>
-  <div class="gline"></div>
-
-  <div class="fam-grid">
-    <div class="fam-col">
-      <span class="fam-col-role">Padres de la novia</span>
-      <p class="fam-col-nms"><span class="fam-n">Patricia Pérez Rodríguez</span><span class="fam-sep">&amp;</span><span class="fam-n">José Fernando López García</span></p>
-    </div>
-    <div class="fam-col">
-      <span class="fam-col-role">Padres del novio</span>
-      <p class="fam-col-nms"><span class="fam-n">María Dolores Gallegos Márquez</span><span class="fam-sep">&amp;</span><span class="fam-n">José Luis Busquets Durá</span></p>
-    </div>
-  </div>
-
-  <div class="fam-god fam-god-pend">
-    <span class="fam-col-role">Nuestros padrinos</span>
-    <p class="fam-col-nms"><span class="fam-n">Por confirmar</span></p>
-  </div>
-</section>
-
-
-<!-- ═══════════════ 7. CÓDIGO DE VESTIMENTA ═════════ -->
 <section id="dresscode" class="pa-dc" aria-label="Código de vestimenta">
+  <div class="bgx t bgx-h4" style="--img:var(--f4)" aria-hidden="true"></div>
   <span class="lbl">Código de vestimenta</span>
   <h2 class="ttl">Formal con tenis</h2>
   <div class="gline"></div>
@@ -3876,7 +3884,6 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
     <p class="pa-dc-sub">Colores a evitar</p>
     <ul class="pa-dc-sws pa-dc-one" role="list">
       <li class="pa-dc-sw" style="--c:#FFFFFF;--d:0s"><span class="pa-dc-dot" aria-hidden="true"><span class="pa-dc-fill"></span></span><span class="pa-dc-name">Blanco</span></li>
-      <li class="pa-dc-sw" style="--c:#FFFCF5;--d:-1.2s"><span class="pa-dc-dot" aria-hidden="true"><span class="pa-dc-fill"></span></span><span class="pa-dc-name">Blanco hueso</span></li>
     </ul>
   </div>
 
@@ -3884,7 +3891,6 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ 8. HOSPEDAJE ═══════════════════ -->
 <section id="hospedaje" class="pa-hs">
   <span class="lbl">Para tu estancia</span>
   <h2 class="ttl">Hospedaje sugerido</h2>
@@ -3946,163 +3952,8 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ GALERÍA ═══════════════ -->
-<section id="fotos" class="sw">
-  <span class="lbl">Nosotros</span>
-  <h2 class="ttl">Nuestras fotos</h2>
-  <div class="gline"></div>
-  <div class="sw-wrap">
-    <div class="sw-track" id="swTrack" aria-label="Fotos de Bruno y Mafer">
-      <figure class="sw-sl"><img src="fotos/foto12.jpg" alt="Bruno y Mafer · foto 1" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto04.jpg" alt="Bruno y Mafer · foto 2" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto08.jpg" alt="Bruno y Mafer · foto 3" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto06.jpg" alt="Bruno y Mafer · foto 4" decoding="async"></figure>
-    </div>
-    <button class="sw-ar sw-prev" type="button" aria-label="Foto anterior">&larr;</button>
-    <button class="sw-ar sw-next" type="button" aria-label="Foto siguiente">&rarr;</button>
-  </div>
-  <div class="sw-dots" id="swDots" aria-hidden="true"></div>
-</section>
-
-
-<!-- ═══════════════ 9. MESA DE REGALOS ═══════════════ -->
-<section id="gifts" class="pa-gf">
-  <div class="pa-gf-rain" id="paGfRain" aria-hidden="true"></div>
-
-  <div class="pa-gf-stage">
-    <span class="lbl">Con cariño</span>
-    <h2 class="ttl">Mesa de regalos</h2>
-    <div class="gline"></div>
-    <p class="gx-sub">Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.</p>
-
-    <div class="giftbox-stage">
-      <canvas id="confetti-canvas" aria-hidden="true"></canvas>
-      <div>
-        <button class="giftbox" id="giftbox" type="button" aria-label="Abrir la mesa de regalos" aria-expanded="false" aria-controls="gift-reveal">
-          <svg viewBox="0 0 200 190" fill="none" aria-hidden="true">
-            <rect x="26" y="72" width="148" height="104" rx="4" fill="#8A9887"/>
-            <rect x="26" y="72" width="148" height="104" rx="4" fill="url(#gbShade)"/>
-            <rect x="88" y="72" width="24" height="104" fill="#EDE1D3"/>
-            <rect x="26" y="112" width="148" height="15" fill="#EDE1D3"/>
-            <rect x="26.7" y="72.7" width="146.6" height="102.6" rx="3.3" stroke="#65534A" stroke-width="1.2"/>
-            <g class="giftbox-lid">
-              <rect x="16" y="54" width="168" height="26" rx="4" fill="#A9B298"/>
-              <rect x="16.7" y="54.7" width="166.6" height="24.6" rx="3.3" stroke="#65534A" stroke-width="1.2"/>
-              <rect x="88" y="54" width="24" height="26" fill="#EDE1D3"/>
-              <path d="M100 54 C100 40 84 26 70 32 C58 37 62 52 78 54 Z" fill="#EDE1D3" stroke="#65534A" stroke-width="1.1"/>
-              <path d="M100 54 C100 40 116 26 130 32 C142 37 138 52 122 54 Z" fill="#EDE1D3" stroke="#65534A" stroke-width="1.1"/>
-              <circle cx="100" cy="52" r="8" fill="#F4EFE9" stroke="#65534A" stroke-width="1.1"/>
-            </g>
-            <defs>
-              <linearGradient id="gbShade" x1="26" y1="72" x2="174" y2="176" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#000000" stop-opacity=".16"/>
-              </linearGradient>
-            </defs>
-          </svg>
-        </button>
-        <span class="giftbox-cta" id="giftbox-cta">Toca el regalo</span>
-      </div>
-    </div>
-
-    <div class="gift-backdrop" id="gift-backdrop" role="dialog" aria-modal="true" aria-label="Mesa de regalos">
-      <div class="gift-reveal" id="gift-reveal">
-        <button class="gift-close" id="gift-close" type="button" aria-label="Cerrar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-        </button>
-        <div class="gift-reveal-eyebrow">Elige una opción</div>
-        <div class="gr-viewport" id="gr-viewport">
-          <div class="gr-track" id="gr-track">
-            <div class="gr-slide">
-              <div class="gr-logo"><img src="logos/amazon.png" alt="Amazon" width="600" height="181" decoding="async"></div>
-              <div class="gr-title">Mesa de regalos</div>
-              <div class="gr-desc">Lista de regalos en línea<br>Envío directo a los novios</div>
-              <a class="gr-btn" href="https://www.amazon.com.mx/wedding/share/bm2027" target="_blank" rel="noopener">Ver mesa</a>
-            </div>
-            <div class="gr-slide">
-              <div class="gr-logo"><img src="logos/liverpool.png" alt="Liverpool" width="508" height="121" decoding="async"></div>
-              <div class="gr-title">Mesa de regalos</div>
-              <div class="gr-desc">Número de evento <b>60063818</b><br>Envío directo a los novios</div>
-              <a class="gr-btn" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60063818" target="_blank" rel="noopener">Ver mesa</a>
-            </div>
-          </div>
-        </div>
-        <div class="gr-nav">
-          <button class="gr-arrow" id="gr-prev" type="button" aria-label="Opción anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-          <div class="gr-dots" id="gr-dots"></div>
-          <button class="gr-arrow" id="gr-next" type="button" aria-label="Siguiente opción"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
-        </div>
-        <div class="gr-hint">Desliza para cambiar de opción</div>
-      </div>
-    </div>
-
-    <p class="gx-sob-lbl">Lluvia de sobres</p>
-    <div class="pa-env-wrap" id="paEnvWrap">
-      <button class="pa-env" id="paEnv" type="button" aria-expanded="false" aria-controls="paEnvMsg" aria-label="Sobre de regalos: toca para abrir">
-        <span class="pa-env-body" id="paEnvBody">
-          <svg class="pa-env-svg" viewBox="0 0 260 200" preserveAspectRatio="none" aria-hidden="true">
-            <defs><linearGradient id="paEnvPaper" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#EDE1D3"/><stop offset="100%" stop-color="#F8F4EE"/></linearGradient></defs>
-            <rect x="18" y="52" width="224" height="132" rx="8" fill="url(#paEnvPaper)" stroke="#8A7469" stroke-width="1.4"/>
-            <path d="M18 184 L130 110 L242 184" stroke="rgba(101,83,74,.35)" stroke-width="1.1" fill="none"/>
-          </svg>
-          <span class="pa-env-flap" aria-hidden="true">
-            <svg viewBox="0 0 224 86" preserveAspectRatio="none">
-              <defs><linearGradient id="paEnvFlap" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#E4DACE"/><stop offset="100%" stop-color="#F8F4EE"/></linearGradient></defs>
-              <path d="M0 0 L112 86 L224 0 Z" fill="url(#paEnvFlap)" stroke="#8A7469" stroke-width="1.5" stroke-linejoin="round"/>
-            </svg>
-          </span>
-          <svg class="pa-env-seal" viewBox="0 0 60 60" aria-hidden="true">
-            <defs><radialGradient id="paSealWax" cx="38%" cy="32%" r="75%"><stop offset="0%" stop-color="#A9B298"/><stop offset="55%" stop-color="#8A9887"/><stop offset="100%" stop-color="#5E6B5B"/></radialGradient></defs>
-            <circle cx="30" cy="30" r="28" fill="url(#paSealWax)"/>
-            <circle cx="30" cy="30" r="21.5" fill="none" stroke="#F4EFE9" stroke-width=".9" opacity=".8"/>
-            <text x="30" y="35.4" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-weight="500" font-size="15" fill="#F4EFE9">B&amp;M</text>
-          </svg>
-        </span>
-      </button>
-      <button class="pa-env-hint" id="paEnvHint" type="button" aria-controls="paEnvMsg">Toca para abrir</button>
-      <div class="pa-env-msg" id="paEnvMsg" aria-live="polite">
-        <p class="pa-env-title">Lluvia de sobres</p>
-        <span class="pa-env-div" aria-hidden="true">&#10022;</span>
-        <p class="pa-env-desc">Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════ 10. ÁLBUM COMPARTIDO ══════════════ -->
-<section id="album">
-  <span class="lbl">Comparte tus momentos</span>
-  <h2 class="ttl">Álbum de fotos</h2>
-  <div class="gline"></div>
-  <p class="alb-sub">Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.</p>
-
-  <!-- Álbum de Elysium: el QR abre /album → panel-invitados.vercel.app/subir/boda-bruno-y-mafer -->
-  <div class="alb-qr-wrap album-qr" id="albQrWrap" data-fecha="2027-02-27">
-    <div class="alb-qr-frame">
-      <img src="qr-album.png" alt="Código QR del álbum de fotos" class="alb-qr" width="260" height="260">
-    </div>
-  </div>
-
-  <a href="/album" id="albBtn" class="btn btn-olive alb-btn album-btn" style="max-width:310px;margin:0 auto;display:flex">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-    Subir mis fotos
-  </a>
-
-  <p class="alb-hint album-aviso" id="albHint">El álbum de fotos se habilita el día del evento. Regresa aquí y sube todas tus fotos de la noche.</p>
-  <script>
-    (function(){
-      var box = document.querySelector('.album-qr');
-      if(!box) return;
-      var p = box.dataset.fecha.split('-');
-      var abre = new Date(+p[0], +p[1] - 1, +p[2], 0, 0, 0);
-      if(new Date() < abre) box.classList.add('bloqueado');
-    })();
-  </script>
-</section>
-
-
-<!-- ═══════════════ 11. RSVP ═════════════════════════ -->
 <section id="rsvp">
+  <div class="bgx b bgx-h5" style="--img:var(--f5)" aria-hidden="true"></div>
   <span class="lbl">Confirmación de asistencia</span>
   <h2 class="ttl">¿Nos acompañas?</h2>
   <div class="gline"></div>
@@ -4216,16 +4067,156 @@ html[data-theme=negro] .cd-dot{background:#C9B48C !important}html[data-theme=neg
 </section>
 
 
-<!-- ═══════════════ NUESTRA HISTORIA (mosaico, como la plantilla 57) ═══════════════ -->
-<section id="recuerdos">
-  <span class="lbl">Momentos</span>
-  <h2 class="ttl">Recuerdos</h2>
+<section id="fotos" class="sw">
+  <h2 class="ttl">Nuestras fotos</h2>
   <div class="gline"></div>
-  <p class="gal-sub">Algunos de nuestros recuerdos juntos</p>
-  <div class="mo-grid">
-    <figure class="mo-it"><img src="fotos/foto03.jpg" alt="Mafer y Bruno sentados sonriendo" width="900" height="1350" loading="lazy" decoding="async"></figure>
-    <figure class="mo-it mo-low"><img src="fotos/foto07.jpg" alt="Frente al portón" width="900" height="1350" loading="lazy" decoding="async"></figure>
+  <div class="sw-wrap">
+    <div class="sw-track" id="swTrack" aria-label="Fotos de Bruno y Mafer">
+      <figure class="sw-sl"><img src="fotos/foto04.jpg" alt="Bruno y Mafer · foto 1" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto12.jpg" alt="Bruno y Mafer · foto 2" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto08.jpg" alt="Bruno y Mafer · foto 3" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto06.jpg" alt="Bruno y Mafer · foto 4" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto03.jpg" alt="Bruno y Mafer · foto 5" decoding="async"></figure>
+      <figure class="sw-sl"><img src="fotos/foto07.jpg" alt="Bruno y Mafer · foto 6" decoding="async"></figure>
+    </div>
+    <button class="sw-ar sw-prev" type="button" aria-label="Foto anterior">&larr;</button>
+    <button class="sw-ar sw-next" type="button" aria-label="Foto siguiente">&rarr;</button>
   </div>
+  <div class="sw-dots" id="swDots" aria-hidden="true"></div>
+</section>
+
+
+<section id="gifts" class="pa-gf">
+  <div class="pa-gf-rain" id="paGfRain" aria-hidden="true"></div>
+
+  <div class="pa-gf-stage">
+    <span class="lbl">Con cariño</span>
+    <h2 class="ttl">Mesa de regalos</h2>
+    <div class="gline"></div>
+    <p class="gx-sub">Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.</p>
+
+    <div class="giftbox-stage">
+      <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+      <div>
+        <button class="giftbox" id="giftbox" type="button" aria-label="Abrir la mesa de regalos" aria-expanded="false" aria-controls="gift-reveal">
+          <svg viewBox="0 0 200 190" fill="none" aria-hidden="true">
+            <rect x="26" y="72" width="148" height="104" rx="4" fill="#8A9887"/>
+            <rect x="26" y="72" width="148" height="104" rx="4" fill="url(#gbShade)"/>
+            <rect x="88" y="72" width="24" height="104" fill="#EDE1D3"/>
+            <rect x="26" y="112" width="148" height="15" fill="#EDE1D3"/>
+            <rect x="26.7" y="72.7" width="146.6" height="102.6" rx="3.3" stroke="#65534A" stroke-width="1.2"/>
+            <g class="giftbox-lid">
+              <rect x="16" y="54" width="168" height="26" rx="4" fill="#A9B298"/>
+              <rect x="16.7" y="54.7" width="166.6" height="24.6" rx="3.3" stroke="#65534A" stroke-width="1.2"/>
+              <rect x="88" y="54" width="24" height="26" fill="#EDE1D3"/>
+              <path d="M100 54 C100 40 84 26 70 32 C58 37 62 52 78 54 Z" fill="#EDE1D3" stroke="#65534A" stroke-width="1.1"/>
+              <path d="M100 54 C100 40 116 26 130 32 C142 37 138 52 122 54 Z" fill="#EDE1D3" stroke="#65534A" stroke-width="1.1"/>
+              <circle cx="100" cy="52" r="8" fill="#F4EFE9" stroke="#65534A" stroke-width="1.1"/>
+            </g>
+            <defs>
+              <linearGradient id="gbShade" x1="26" y1="72" x2="174" y2="176" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#000000" stop-opacity=".16"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </button>
+        <span class="giftbox-cta" id="giftbox-cta">Toca el regalo</span>
+      </div>
+    </div>
+
+    <div class="gift-backdrop" id="gift-backdrop" role="dialog" aria-modal="true" aria-label="Mesa de regalos">
+      <div class="gift-reveal" id="gift-reveal">
+        <button class="gift-close" id="gift-close" type="button" aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+        <div class="gift-reveal-eyebrow">Elige una opción</div>
+        <div class="gr-viewport" id="gr-viewport">
+          <div class="gr-track" id="gr-track">
+            <div class="gr-slide">
+              <div class="gr-logo"><img src="logos/amazon.png" alt="Amazon" width="600" height="181" decoding="async"></div>
+              <div class="gr-title">Mesa de regalos</div>
+              <div class="gr-desc">Lista de regalos en línea<br>Envío directo a los novios</div>
+              <a class="gr-btn" href="https://www.amazon.com.mx/wedding/share/bm2027" target="_blank" rel="noopener">Ver mesa</a>
+            </div>
+            <div class="gr-slide">
+              <div class="gr-logo"><img src="logos/liverpool.png" alt="Liverpool" width="508" height="121" decoding="async"></div>
+              <div class="gr-title">Mesa de regalos</div>
+              <div class="gr-desc">Número de evento <b>60063818</b><br>Envío directo a los novios</div>
+              <a class="gr-btn" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60063818" target="_blank" rel="noopener">Ver mesa</a>
+            </div>
+          </div>
+        </div>
+        <div class="gr-nav">
+          <button class="gr-arrow" id="gr-prev" type="button" aria-label="Opción anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <div class="gr-dots" id="gr-dots"></div>
+          <button class="gr-arrow" id="gr-next" type="button" aria-label="Siguiente opción"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="gr-hint">Desliza para cambiar de opción</div>
+      </div>
+    </div>
+
+    <p class="gx-sob-lbl">Lluvia de sobres</p>
+    <div class="pa-env-wrap" id="paEnvWrap">
+      <button class="pa-env" id="paEnv" type="button" aria-expanded="false" aria-controls="paEnvMsg" aria-label="Sobre de regalos: toca para abrir">
+        <span class="pa-env-body" id="paEnvBody">
+          <svg class="pa-env-svg" viewBox="0 0 260 200" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="paEnvPaper" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#EDE1D3"/><stop offset="100%" stop-color="#F8F4EE"/></linearGradient></defs>
+            <rect x="18" y="52" width="224" height="132" rx="8" fill="url(#paEnvPaper)" stroke="#8A7469" stroke-width="1.4"/>
+            <path d="M18 184 L130 110 L242 184" stroke="rgba(101,83,74,.35)" stroke-width="1.1" fill="none"/>
+          </svg>
+          <span class="pa-env-flap" aria-hidden="true">
+            <svg viewBox="0 0 224 86" preserveAspectRatio="none">
+              <defs><linearGradient id="paEnvFlap" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#E4DACE"/><stop offset="100%" stop-color="#F8F4EE"/></linearGradient></defs>
+              <path d="M0 0 L112 86 L224 0 Z" fill="url(#paEnvFlap)" stroke="#8A7469" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <svg class="pa-env-seal" viewBox="0 0 60 60" aria-hidden="true">
+            <defs><radialGradient id="paSealWax" cx="38%" cy="32%" r="75%"><stop offset="0%" stop-color="#A9B298"/><stop offset="55%" stop-color="#8A9887"/><stop offset="100%" stop-color="#5E6B5B"/></radialGradient></defs>
+            <circle cx="30" cy="30" r="28" fill="url(#paSealWax)"/>
+            <circle cx="30" cy="30" r="21.5" fill="none" stroke="#F4EFE9" stroke-width=".9" opacity=".8"/>
+            <text x="30" y="35.4" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-weight="500" font-size="15" fill="#F4EFE9">B&amp;M</text>
+          </svg>
+        </span>
+      </button>
+      <button class="pa-env-hint" id="paEnvHint" type="button" aria-controls="paEnvMsg">Toca para abrir</button>
+      <div class="pa-env-msg" id="paEnvMsg" aria-live="polite">
+        <p class="pa-env-title">Lluvia de sobres</p>
+        <span class="pa-env-div" aria-hidden="true">&#10022;</span>
+        <p class="pa-env-desc">Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="album">
+  <span class="lbl">Comparte tus momentos</span>
+  <h2 class="ttl">Álbum de fotos</h2>
+  <div class="gline"></div>
+  <p class="alb-sub">Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.</p>
+
+  <!-- Álbum de Elysium: el QR abre /album → panel-invitados.vercel.app/subir/boda-bruno-y-mafer -->
+  <div class="alb-qr-wrap album-qr" id="albQrWrap" data-fecha="2027-02-27">
+    <div class="alb-qr-frame">
+      <img src="qr-album.png" alt="Código QR del álbum de fotos" class="alb-qr" width="260" height="260">
+    </div>
+  </div>
+
+  <a href="/album" id="albBtn" class="btn btn-olive alb-btn album-btn" style="max-width:310px;margin:0 auto;display:flex">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+    Subir mis fotos
+  </a>
+
+  <p class="alb-hint album-aviso" id="albHint">El álbum de fotos se habilita el día del evento. Regresa aquí y sube todas tus fotos de la noche.</p>
+  <script>
+    (function(){
+      var box = document.querySelector('.album-qr');
+      if(!box) return;
+      var p = box.dataset.fecha.split('-');
+      var abre = new Date(+p[0], +p[1] - 1, +p[2], 0, 0, 0);
+      if(new Date() < abre) box.classList.add('bloqueado');
+    })();
+  </script>
 </section>
 
 
@@ -6182,7 +6173,7 @@ function initPadrinos(){
 <script>
 /* ═════════ IDIOMA · Español / English ═════════ */
 (function(){
-  var EN = {"Color de la invitación": "Invitation color", "Él": "Him", "Ella": "Her", "Oro": "Gold", "Negro": "Black", "Salvia": "Sage", "Sobre de regalos: toca para cerrar": "Gift envelope: tap to close", "Sobre de regalos: toca para abrir": "Gift envelope: tap to open", "Siguiente opción": "Next option", "Opción anterior": "Previous option", "Abrir la mesa de regalos": "Open the gift registry", "Desliza para girar": "Swipe to spin", "Toca para cerrar": "Tap to close", "Toca para abrir": "Tap to open", "Lista de regalos en línea": "Online gift list", "Envío directo a los novios": "Shipped directly to the couple", "Número de evento": "Event number", "Desliza para cambiar de opción": "Swipe to change option", "Ver mesa": "View registry", "Elige una opción": "Choose an option", "Toca el regalo": "Tap the gift", "Recuerdos": "Memories", "Tu presencia lo es todo": "Your presence is everything", "Evento solo para adultos": "Adults-only event", "¿Nos acompañas?": "Will you join us?", "Hospedaje sugerido": "Suggested lodging", "de nuestras familias": "of our families", "Reserva la fecha": "Save the date", "Cuenta regresiva": "Countdown", "Bruno y Mafer": "Bruno and Mafer", "27 · Febrero · 2027": "February · 27 · 2027", "Abrir invitación": "Open invitation", "Menú": "Menu", "Nuestra historia": "Our story", "La celebración": "The celebration", "Itinerario": "Itinerary", "Familias": "Families", "Vestimenta": "Dress code", "Hospedaje": "Lodging", "Fotos": "Photos", "Mesa de regalos": "Gift registry", "Álbum": "Album", "Confirmar asistencia": "Confirm attendance", "Nos casamos": "We are getting married", "Sábado · 27 · Febrero · 2027": "Saturday · February · 27 · 2027", "Guadalajara · Jalisco": "Guadalajara · Jalisco", "Esta invitación es para": "This invitation is for", "Desliza": "Scroll", "Bruno & Mafer": "Bruno & Mafer", "Nuestra": "Our", "historia": "story", "Una de nuestras primeras sesiones juntos": "One of our first photo sessions together", "Con el amor que nos une, queremos compartir contigo el día en que uniremos nuestras vidas.": "With the love that unites us, we want to share with you the day we join our lives.", "Será un honor contar con tu presencia en este nuevo comienzo.": "It will be an honor to have you with us at this new beginning.", "El gran día llega en": "The big day arrives in", "Cuenta": "The", "regresiva": "countdown", "Días": "Days", "Horas": "Hours", "Minutos": "Minutes", "Segundos": "Seconds", "¿Dónde y cuándo?": "Where and when?", "La": "The", "celebración": "celebration", "Ceremonia civil y recepción": "Civil ceremony and reception", "Todo sera en el mismo lugar": "Everything will be at the same place", "Ver ubicación": "View location", "No lo olvides": "Do not forget", "Reserva la": "Save the", "fecha": "date", "Febrero": "February", "Agregar al calendario": "Add to calendar", "El día de la boda": "The wedding day", "Todo sera en el mismo lugar – La Macarena Salón Boutique": "Everything will be at the same place – La Macarena Salón Boutique", "Ceremonia Civil": "Civil Ceremony", "Coctel": "Cocktail", "Primer Baile": "First Dance", "Cena": "Dinner", "Party Time": "Party Time", "Fin": "End", "Con el amor": "With the love", "de nuestras": "of our", "familias": "families", "Padres de la novia": "Bride's parents", "Padres del novio": "Groom's parents", "Nuestros padrinos": "Our godparents", "Por confirmar": "To be confirmed", "Código de vestimenta": "Dress code", "Formal con tenis": "Formal with sneakers", "Caballeros": "Gentlemen", "Ver ideas": "See ideas", "Damas": "Ladies", "Colores a evitar": "Colors to avoid", "Blanco": "White", "Blanco hueso": "Off-white", "El blanco y sus tonos están reservados para la novia. ¡Gracias por tu comprensión!": "White and its shades are reserved for the bride. Thank you for understanding!", "Chaleco y pantalón de vestir": "Vest and dress trousers", "Traje en tono arena": "Sand-colored suit", "Traje oscuro": "Dark suit", "Vestido largo claro": "Light long dress", "Vestido marino": "Navy dress", "Vestido champagne": "Champagne dress", "Para tu estancia": "For your stay", "sugerido": "suggested", "Quédate cerca de la recepción": "Stay close to the reception", "Lista": "List", "Mapa": "Map", "Hotel": "Hotel", "en auto a la recepción": "by car to the reception", "Reservar": "Book", "Cómo llegar": "Directions", "Recepción": "Reception", "Cargando mapa…": "Loading map…", "Toca un número para ver el hotel": "Tap a number to see the hotel", "Usa dos dedos para mover el mapa": "Use two fingers to move the map", "No se pudo cargar el mapa": "The map could not be loaded", "Nosotros": "Us", "Nuestras fotos": "Our photos", "Desliza para ver más": "Swipe to see more", "Con cariño": "With love", "Mesa de": "Gift", "regalos": "registry", "Tu presencia es nuestro regalo": "Your presence is our gift", "Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.": "If you wish to give us a gift, we have set up registries at Amazon and Liverpool, and we will also have an envelope shower.", "Mesa de regalos Amazon": "Amazon gift registry", "Mesa de regalos Liverpool": "Liverpool gift registry", "Ver mesa de regalos": "View gift registry", "Lluvia de sobres": "Envelope shower", "Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.": "If you prefer to give us cash, we will have an envelope shower on our wedding day.", "Comparte tus momentos": "Share your moments", "Álbum de": "Photo", "fotos": "album", "Álbum de fotos": "Photo album", "Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.": "Help us keep every moment: upload the photos you take during the event here.", "Subir mis fotos": "Upload my photos", "El álbum de fotos se habilita el día del evento. Regresa aquí y sube todas tus fotos de la noche.": "The photo album opens on the day of the event. Come back here and upload all your photos from the night.", "Confirmación de asistencia": "RSVP", "¿Nos": "Will you", "acompañas?": "join us?", "Aviso especial": "Special notice", "Evento solo para": "Event for", "adultos": "adults only", "Con todo nuestro cariño hemos pensado esta celebración para adultos. Sabemos que amas a tus pequeños tanto como nosotros, y por eso te regalamos esta noche para disfrutarla con nosotros. Gracias por tu comprensión.": "With all our love we have planned this celebration for adults. We know you love your little ones as much as we do, so we are giving you this night to enjoy with us. Thank you for understanding.", "Tu presencia lo": "Your presence is", "es todo": "everything", "Confírmanos tu asistencia antes del": "Please confirm your attendance before", "8 de enero de 2027": "January 8, 2027", ". Nos hará muy felices saber que estarás con nosotros.": ". We will be so happy to know you will be with us.", "Pases asignados": "Assigned passes", "Sí asistiré": "I will attend", "No podré asistir": "I cannot attend", "Escribe el nombre completo de cada persona": "Write each person's full name", "Modificar mi respuesta": "Edit my response", "Este es tu pase": "This is your pass", "Preséntalo": "Present it", "El día del evento, en la recepción": "On the day of the event, at the reception", "No encontramos tu invitación. Pide a los novios que te envíen tu enlace de nuevo.": "We could not find your invitation. Ask the couple to send you your link again.", "Fecha límite · 8 de enero de 2027": "Deadline · January 8, 2027", "Notas importantes": "Important notes", "El día del evento presenta tu pase en la recepción. Te pedimos de la manera más atenta respetar el número de pases asignados en tu invitación: cada lugar fue reservado con mucho cariño.": "On the day of the event, show your pass at the reception. We kindly ask you to respect the number of passes assigned in your invitation: each seat was reserved with great care.", "En caso de no confirmar asistencia, comprenderemos que no podrás acompañarnos ese día.": "If you do not confirm, we will understand that you will not be able to join us that day.", "Actualizar respuesta": "Update response", "Enviando…": "Sending…", "Fecha límite alcanzada": "Deadline reached", "La fecha para confirmar asistencia ha pasado.": "The date to confirm attendance has passed.", "Para confirmar necesitas abrir el enlace personalizado que te enviamos. Ese enlace lleva tu nombre y tus pases.": "To confirm you need to open the personalized link we sent you. That link carries your name and your passes.", "Por favor indícanos si podrás acompañarnos.": "Please let us know if you will be able to join us.", "Por favor escribe al menos un nombre completo.": "Please write at least one full name.", "Escribe un solo nombre en cada campo. Si vienen más personas, sube el contador y escribe cada nombre en su propio campo.": "Write only one name in each field. If more people are coming, raise the counter and write each name in its own field.", "Sin conexión. Verifica tu internet e inténtalo de nuevo.": "No connection. Check your internet and try again.", "No pudimos identificar tu invitación. Abre el enlace personalizado que te enviamos; ese es el único que registra tu confirmación.": "We could not identify your invitation. Open the personalized link we sent you; it is the only one that records your confirmation.", "Esta invitación ya no está activa. Por favor contacta a los novios para que te envíen un enlace nuevo.": "This invitation is no longer active. Please contact the couple so they can send you a new link.", "Hubo un problema al enviar. Inténtalo de nuevo.": "There was a problem sending. Please try again.", "¡Gracias por confirmar!": "Thank you for confirming!", "Gracias por avisarnos": "Thank you for letting us know", "Lamentamos que no puedas acompañarnos. Te vamos a extrañar.": "We are sorry you cannot join us. We will miss you.", "Usarás todos tus pases": "You will use all your passes", "Tu nombre completo": "Your full name", "Momentos": "Moments", "Algunos de nuestros recuerdos juntos": "Some of our memories together", "Con amor, los novios": "With love, the couple", "Diseño por @elysium.invitaciones": "Design by @elysium.invitaciones", "Pausar música": "Pause music", "Reproducir música": "Play music", "Secciones de la invitación": "Invitation sections", "Cerrar menú": "Close menu", "Jardín de La Macarena Salón Boutique iluminado de noche": "La Macarena Salón Boutique garden lit up at night", "Calendario de febrero de 2027 con el sábado 27 marcado": "February 2027 calendar with Saturday 27 marked", "Ver ideas de vestimenta para caballeros": "See dress ideas for gentlemen", "Ver ideas de vestimenta para damas": "See dress ideas for ladies", "Ver hospedaje como lista o mapa": "View lodging as a list or a map", "Mapa del hotel y la recepción": "Map of the hotel and the reception", "Acercar": "Zoom in", "Alejar": "Zoom out", "Ver todo": "See all", "Cerrar": "Close", "Foto anterior": "Previous photo", "Foto siguiente": "Next photo", "Fotos de Bruno y Mafer": "Photos of Bruno and Mafer", "Beso al atardecer": "Kiss at sunset", "Abrazo en blanco y negro": "Black and white embrace", "Luz de atardecer junto al muro": "Sunset light by the wall", "Bruno y Mafer frente a frente": "Bruno and Mafer face to face", "Código QR del álbum de fotos": "Photo album QR code", "Quitar un pase": "Remove a pass", "Agregar un pase": "Add a pass", "Mafer y Bruno sentados sonriendo": "Mafer and Bruno sitting and smiling", "Frente al portón": "In front of the gate", "Ideas de vestimenta": "Dress ideas", "Anterior": "Previous", "Siguiente": "Next", "Bruno y Mafer caminando de la mano": "Bruno and Mafer walking hand in hand", "Idioma / Language": "Idioma / Language", "Recepción: La Macarena Salón Boutique": "Reception: La Macarena Salón Boutique", "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel": "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel", "Bruno & Mafer · 27 · Febrero · 2027": "Bruno & Mafer · February · 27 · 2027"};
+  var EN = {"Bienvenida": "Welcome", "Con amor": "With love", "Nuestras Familias": "Our Families", "Celebración": "Celebration", "Color de la invitación": "Invitation color", "Él": "Him", "Ella": "Her", "Oro": "Gold", "Negro": "Black", "Salvia": "Sage", "Sobre de regalos: toca para cerrar": "Gift envelope: tap to close", "Sobre de regalos: toca para abrir": "Gift envelope: tap to open", "Siguiente opción": "Next option", "Opción anterior": "Previous option", "Abrir la mesa de regalos": "Open the gift registry", "Desliza para girar": "Swipe to spin", "Toca para cerrar": "Tap to close", "Toca para abrir": "Tap to open", "Lista de regalos en línea": "Online gift list", "Envío directo a los novios": "Shipped directly to the couple", "Número de evento": "Event number", "Desliza para cambiar de opción": "Swipe to change option", "Ver mesa": "View registry", "Elige una opción": "Choose an option", "Toca el regalo": "Tap the gift", "Recuerdos": "Memories", "Tu presencia lo es todo": "Your presence is everything", "Evento solo para adultos": "Adults-only event", "¿Nos acompañas?": "Will you join us?", "Hospedaje sugerido": "Suggested lodging", "de nuestras familias": "of our families", "Reserva la fecha": "Save the date", "Cuenta regresiva": "Countdown", "Bruno y Mafer": "Bruno and Mafer", "27 · Febrero · 2027": "February · 27 · 2027", "Abrir invitación": "Open invitation", "Menú": "Menu", "Nuestra historia": "Our story", "La celebración": "The celebration", "Itinerario": "Itinerary", "Familias": "Families", "Vestimenta": "Dress code", "Hospedaje": "Lodging", "Fotos": "Photos", "Mesa de regalos": "Gift registry", "Álbum": "Album", "Confirmar asistencia": "Confirm attendance", "Nos casamos": "We are getting married", "Sábado · 27 · Febrero · 2027": "Saturday · February · 27 · 2027", "Guadalajara · Jalisco": "Guadalajara · Jalisco", "Esta invitación es para": "This invitation is for", "Desliza": "Scroll", "Bruno & Mafer": "Bruno & Mafer", "Nuestra": "Our", "historia": "story", "Una de nuestras primeras sesiones juntos": "One of our first photo sessions together", "Con el amor que nos une, queremos compartir contigo el día en que uniremos nuestras vidas.": "With the love that unites us, we want to share with you the day we join our lives.", "Será un honor contar con tu presencia en este nuevo comienzo.": "It will be an honor to have you with us at this new beginning.", "El gran día llega en": "The big day arrives in", "Cuenta": "The", "regresiva": "countdown", "Días": "Days", "Horas": "Hours", "Minutos": "Minutes", "Segundos": "Seconds", "¿Dónde y cuándo?": "Where and when?", "La": "The", "celebración": "celebration", "Ceremonia civil y recepción": "Civil ceremony and reception", "Todo sera en el mismo lugar": "Everything will be at the same place", "Ver ubicación": "View location", "No lo olvides": "Do not forget", "Reserva la": "Save the", "fecha": "date", "Febrero": "February", "Agregar al calendario": "Add to calendar", "El día de la boda": "The wedding day", "Todo sera en el mismo lugar – La Macarena Salón Boutique": "Everything will be at the same place – La Macarena Salón Boutique", "Ceremonia Civil": "Civil Ceremony", "Coctel": "Cocktail", "Primer Baile": "First Dance", "Cena": "Dinner", "Party Time": "Party Time", "Fin": "End", "Con el amor": "With the love", "de nuestras": "of our", "familias": "families", "Padres de la novia": "Bride's parents", "Padres del novio": "Groom's parents", "Nuestros padrinos": "Our godparents", "Por confirmar": "To be confirmed", "Código de vestimenta": "Dress code", "Formal con tenis": "Formal with sneakers", "Caballeros": "Gentlemen", "Ver ideas": "See ideas", "Damas": "Ladies", "Colores a evitar": "Colors to avoid", "Blanco": "White", "Blanco hueso": "Off-white", "El blanco y sus tonos están reservados para la novia. ¡Gracias por tu comprensión!": "White and its shades are reserved for the bride. Thank you for understanding!", "Chaleco y pantalón de vestir": "Vest and dress trousers", "Traje en tono arena": "Sand-colored suit", "Traje oscuro": "Dark suit", "Vestido largo claro": "Light long dress", "Vestido marino": "Navy dress", "Vestido champagne": "Champagne dress", "Para tu estancia": "For your stay", "sugerido": "suggested", "Quédate cerca de la recepción": "Stay close to the reception", "Lista": "List", "Mapa": "Map", "Hotel": "Hotel", "en auto a la recepción": "by car to the reception", "Reservar": "Book", "Cómo llegar": "Directions", "Recepción": "Reception", "Cargando mapa…": "Loading map…", "Toca un número para ver el hotel": "Tap a number to see the hotel", "Usa dos dedos para mover el mapa": "Use two fingers to move the map", "No se pudo cargar el mapa": "The map could not be loaded", "Nosotros": "Us", "Nuestras fotos": "Our photos", "Desliza para ver más": "Swipe to see more", "Con cariño": "With love", "Mesa de": "Gift", "regalos": "registry", "Tu presencia es nuestro regalo": "Your presence is our gift", "Si deseas tener un detalle con nosotros, preparamos una mesa de regalos en Amazon y en Liverpool, y también contaremos con lluvia de sobres.": "If you wish to give us a gift, we have set up registries at Amazon and Liverpool, and we will also have an envelope shower.", "Mesa de regalos Amazon": "Amazon gift registry", "Mesa de regalos Liverpool": "Liverpool gift registry", "Ver mesa de regalos": "View gift registry", "Lluvia de sobres": "Envelope shower", "Si prefieres obsequiarnos en efectivo, contaremos con lluvia de sobres el día de nuestra boda.": "If you prefer to give us cash, we will have an envelope shower on our wedding day.", "Comparte tus momentos": "Share your moments", "Álbum de": "Photo", "fotos": "album", "Álbum de fotos": "Photo album", "Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.": "Help us keep every moment: upload the photos you take during the event here.", "Subir mis fotos": "Upload my photos", "El álbum de fotos se habilita el día del evento. Regresa aquí y sube todas tus fotos de la noche.": "The photo album opens on the day of the event. Come back here and upload all your photos from the night.", "Confirmación de asistencia": "RSVP", "¿Nos": "Will you", "acompañas?": "join us?", "Aviso especial": "Special notice", "Evento solo para": "Event for", "adultos": "adults only", "Con todo nuestro cariño hemos pensado esta celebración para adultos. Sabemos que amas a tus pequeños tanto como nosotros, y por eso te regalamos esta noche para disfrutarla con nosotros. Gracias por tu comprensión.": "With all our love we have planned this celebration for adults. We know you love your little ones as much as we do, so we are giving you this night to enjoy with us. Thank you for understanding.", "Tu presencia lo": "Your presence is", "es todo": "everything", "Confírmanos tu asistencia antes del": "Please confirm your attendance before", "8 de enero de 2027": "January 8, 2027", ". Nos hará muy felices saber que estarás con nosotros.": ". We will be so happy to know you will be with us.", "Pases asignados": "Assigned passes", "Sí asistiré": "I will attend", "No podré asistir": "I cannot attend", "Escribe el nombre completo de cada persona": "Write each person's full name", "Modificar mi respuesta": "Edit my response", "Este es tu pase": "This is your pass", "Preséntalo": "Present it", "El día del evento, en la recepción": "On the day of the event, at the reception", "No encontramos tu invitación. Pide a los novios que te envíen tu enlace de nuevo.": "We could not find your invitation. Ask the couple to send you your link again.", "Fecha límite · 8 de enero de 2027": "Deadline · January 8, 2027", "Notas importantes": "Important notes", "El día del evento presenta tu pase en la recepción. Te pedimos de la manera más atenta respetar el número de pases asignados en tu invitación: cada lugar fue reservado con mucho cariño.": "On the day of the event, show your pass at the reception. We kindly ask you to respect the number of passes assigned in your invitation: each seat was reserved with great care.", "En caso de no confirmar asistencia, comprenderemos que no podrás acompañarnos ese día.": "If you do not confirm, we will understand that you will not be able to join us that day.", "Actualizar respuesta": "Update response", "Enviando…": "Sending…", "Fecha límite alcanzada": "Deadline reached", "La fecha para confirmar asistencia ha pasado.": "The date to confirm attendance has passed.", "Para confirmar necesitas abrir el enlace personalizado que te enviamos. Ese enlace lleva tu nombre y tus pases.": "To confirm you need to open the personalized link we sent you. That link carries your name and your passes.", "Por favor indícanos si podrás acompañarnos.": "Please let us know if you will be able to join us.", "Por favor escribe al menos un nombre completo.": "Please write at least one full name.", "Escribe un solo nombre en cada campo. Si vienen más personas, sube el contador y escribe cada nombre en su propio campo.": "Write only one name in each field. If more people are coming, raise the counter and write each name in its own field.", "Sin conexión. Verifica tu internet e inténtalo de nuevo.": "No connection. Check your internet and try again.", "No pudimos identificar tu invitación. Abre el enlace personalizado que te enviamos; ese es el único que registra tu confirmación.": "We could not identify your invitation. Open the personalized link we sent you; it is the only one that records your confirmation.", "Esta invitación ya no está activa. Por favor contacta a los novios para que te envíen un enlace nuevo.": "This invitation is no longer active. Please contact the couple so they can send you a new link.", "Hubo un problema al enviar. Inténtalo de nuevo.": "There was a problem sending. Please try again.", "¡Gracias por confirmar!": "Thank you for confirming!", "Gracias por avisarnos": "Thank you for letting us know", "Lamentamos que no puedas acompañarnos. Te vamos a extrañar.": "We are sorry you cannot join us. We will miss you.", "Usarás todos tus pases": "You will use all your passes", "Tu nombre completo": "Your full name", "Momentos": "Moments", "Algunos de nuestros recuerdos juntos": "Some of our memories together", "Con amor, los novios": "With love, the couple", "Diseño por @elysium.invitaciones": "Design by @elysium.invitaciones", "Pausar música": "Pause music", "Reproducir música": "Play music", "Secciones de la invitación": "Invitation sections", "Cerrar menú": "Close menu", "Jardín de La Macarena Salón Boutique iluminado de noche": "La Macarena Salón Boutique garden lit up at night", "Calendario de febrero de 2027 con el sábado 27 marcado": "February 2027 calendar with Saturday 27 marked", "Ver ideas de vestimenta para caballeros": "See dress ideas for gentlemen", "Ver ideas de vestimenta para damas": "See dress ideas for ladies", "Ver hospedaje como lista o mapa": "View lodging as a list or a map", "Mapa del hotel y la recepción": "Map of the hotel and the reception", "Acercar": "Zoom in", "Alejar": "Zoom out", "Ver todo": "See all", "Cerrar": "Close", "Foto anterior": "Previous photo", "Foto siguiente": "Next photo", "Fotos de Bruno y Mafer": "Photos of Bruno and Mafer", "Beso al atardecer": "Kiss at sunset", "Abrazo en blanco y negro": "Black and white embrace", "Luz de atardecer junto al muro": "Sunset light by the wall", "Bruno y Mafer frente a frente": "Bruno and Mafer face to face", "Código QR del álbum de fotos": "Photo album QR code", "Quitar un pase": "Remove a pass", "Agregar un pase": "Add a pass", "Mafer y Bruno sentados sonriendo": "Mafer and Bruno sitting and smiling", "Frente al portón": "In front of the gate", "Ideas de vestimenta": "Dress ideas", "Anterior": "Previous", "Siguiente": "Next", "Bruno y Mafer caminando de la mano": "Bruno and Mafer walking hand in hand", "Idioma / Language": "Idioma / Language", "Recepción: La Macarena Salón Boutique": "Reception: La Macarena Salón Boutique", "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel": "Hotel 1: Candlewood Suites Guadalajara Galerias, an IHG Hotel", "Bruno & Mafer · 27 · Febrero · 2027": "Bruno & Mafer · February · 27 · 2027"};
   var RX = [
     [/^Tienes (\d+) pases reservados\. Aumenta el número de pases que vayas a ocupar\.$/, 'You have $1 passes reserved. Raise the number of passes you will use.'],
     [/^(\d+) de (\d+) pases$/, '$1 of $2 passes'],
@@ -6201,7 +6192,7 @@ function initPadrinos(){
   var lang = 'es';
   try{
     var q = new URLSearchParams(location.search).get('lang');
-    lang = (q === 'en' || q === 'es') ? q : (localStorage.getItem('ely_lang') || 'es');
+    lang = (q === 'en') ? 'en' : (sessionStorage.getItem('ely_lang') === 'en' ? 'en' : 'es');
   }catch(e){}
   var rec = new WeakMap(), arec = new WeakMap(), busy = false;
   var ATTRS = ['alt','aria-label','placeholder','title'];
@@ -6254,7 +6245,7 @@ function initPadrinos(){
   }
   var T0 = document.title, D0 = (document.querySelector('meta[name=description]') || {}).content;
   function apply(l){
-    lang = l; try{ localStorage.setItem('ely_lang', l); }catch(e){}
+    lang = l; try{ sessionStorage.setItem('ely_lang', l); localStorage.removeItem('ely_lang'); }catch(e){}
     document.documentElement.lang = l;
     document.title = l === 'en' ? (EN[norm(T0.replace(/&amp;/g,'&'))] || T0) : T0;
     var md = document.querySelector('meta[name=description]');
@@ -6399,7 +6390,7 @@ function initPadrinos(){
   });
   var phs = document.querySelectorAll('.hx-photo, .story-photo-in, #recuerdos .mo-it');
   phs.forEach(function(el){ el.classList.add('ln-ph'); });
-  var rises = document.querySelectorAll('section > .lbl, section > .ttl, section > .gline');
+  var rises = document.querySelectorAll('section > .ttl');
   rises.forEach(function(el){ el.classList.add('ln-rise'); });
   var all = [].slice.call(boxes).concat([].slice.call(phs), [].slice.call(rises));
   if(reduce || !('IntersectionObserver' in window)){ all.forEach(function(el){ el.classList.add('ln-on'); }); return; }
@@ -6484,6 +6475,11 @@ function initPadrinos(){
   els.forEach(function(el){ io.observe(el); });
   setTimeout(function(){ els.forEach(on); },30000);
 })();
+</script>
+
+<script>
+/* "Toca el regalo" también abre el regalo */
+(function(){ var c = document.getElementById('giftbox-cta'), g = document.getElementById('giftbox'); if(c && g) c.addEventListener('click', function(){ g.click(); }); })();
 </script>
 </body>
 </html>
