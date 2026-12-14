@@ -15,7 +15,32 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Nunito+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
+  <script>
+/* Si una imagen falla (datos móviles que se cortan), se vuelve a pedir sola hasta que carga */
+(function(){
+  var W=[900,2000,4000,8000,15000,25000], rotas=[];
+  function pedir(im){
+    if(!im._u) return; clearTimeout(im._t);
+    var u=im._u.split('#')[0]; im._n=(im._n||0)+1;
+    im.src=u+(u.indexOf('?')<0?'?':'&')+'r='+im._n+'-'+(Date.now()%1e6);
+  }
+  document.addEventListener('error',function(e){
+    var im=e.target; if(!im||im.tagName!=='IMG'||!im.getAttribute('src')) return;
+    if(!im._u){ im._u=im.getAttribute('src'); if(/^(data|blob):/.test(im._u)) return; }
+    im.classList.add('img-rota'); if(rotas.indexOf(im)<0) rotas.push(im);
+    clearTimeout(im._t); im._t=setTimeout(function(){ pedir(im); },W[Math.min(im._n||0,W.length-1)]);
+  },true);
+  document.addEventListener('load',function(e){
+    var im=e.target; if(!im||im.tagName!=='IMG'||!im._u) return;
+    im.classList.remove('img-rota'); clearTimeout(im._t); im._n=0; im._u=null;
+    var k=rotas.indexOf(im); if(k>=0) rotas.splice(k,1);
+  },true);
+  function ya(){ rotas.slice().forEach(pedir); }
+  addEventListener('online',ya);
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) ya(); });
+})();
+</script>
+<style>
 /* ── TOKENS ───────────────────────────────────────────── */
 :root {
   --peach:        #465542;             /* durazno profundo (texto/acento fuerte) */
@@ -3175,7 +3200,7 @@ p,li,.tl-ev,.fam-n,.loc-addr{color:#26302A}
 
 /* ═════════ PORTADA CON FOTO + IDIOMA ═════════ */
 #envelope-screen{display:flex !important;flex-direction:column !important;align-items:stretch !important;justify-content:flex-start !important}
-.cv-photo{flex:0 0 56%;background:url(fotos/foto06.jpg) center 22%/cover no-repeat;position:relative}
+.cv-photo{flex:0 0 56%;background:url(fotos/foto06.webp) center 22%/cover no-repeat;position:relative}
 .cv-in{flex:1;justify-content:center;padding:0 24px 22px;width:100%}
 .cv-mono{font-size:clamp(50px,15vw,66px) !important;margin-top:22px !important}
 .cv-names{font-size:20px !important;margin-top:4px !important}
@@ -3604,6 +3629,9 @@ html body #rsvp#rsvp .rsvp-toggle-btn,html body #hospedaje#hospedaje .pa-hs-btn.
 html body #paHsToggle{display:none !important}
 html body .mn-lang .lang-btn.on{background:#65534A !important;color:#F4EFE9 !important}
 html[data-theme=negro] body .mn-lang .lang-btn.on{background:#C9B48C !important;color:#1C1A18 !important}
+
+img.img-rota{opacity:0 !important}
+.sw-sl{background:rgba(101,83,74,.10)}
 </style>
 </head>
 <body>
@@ -3703,7 +3731,7 @@ html[data-theme=negro] body .mn-lang .lang-btn.on{background:#C9B48C !important;
   </div>
 </div>
 <section id="hero" class="hx">
-  <div class="hx-photo"><img src="fotos/foto02.jpg" alt="Bruno y Mafer" id="heroPic" width="900" height="1350" fetchpriority="high"></div>
+  <div class="hx-photo"><img src="fotos/foto02.webp" alt="Bruno y Mafer" id="heroPic" width="900" height="1350" fetchpriority="high"></div>
   <div class="hx-txt">
     <p class="hx-we" id="hWe">Nos casamos</p>
     <h1 class="hx-names"><span id="hN1">Bruno</span> <span class="hx-amp" id="hAmp">&amp;</span> <span id="hN2">Mafer</span></h1>
@@ -3869,32 +3897,32 @@ html[data-theme=negro] body .mn-lang .lang-btn.on{background:#C9B48C !important;
     <div class="itl-row itl-l">
       <div class="itl-txt"><p class="itl-ev">Ceremonia Civil</p><p class="itl-t">6:00 PM</p></div>
       <span class="itl-tick" aria-hidden="true"></span>
-      <div class="itl-ic" aria-hidden="true" data-ico="iconos/ceremonia.png"><img src="iconos/ceremonia.png" alt="" width="64" height="64" decoding="async"></div>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/ceremonia.webp"><img loading="lazy" src="iconos/ceremonia.webp" alt="" width="64" height="64" decoding="async"></div>
     </div>
     <div class="itl-row itl-r">
       <div class="itl-txt"><p class="itl-ev">Coctel</p><p class="itl-t">7:00 PM</p></div>
       <span class="itl-tick" aria-hidden="true"></span>
-      <div class="itl-ic" aria-hidden="true" data-ico="iconos/coctel.png"><img src="iconos/coctel.png" alt="" width="64" height="64" decoding="async"></div>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/coctel.webp"><img loading="lazy" src="iconos/coctel.webp" alt="" width="64" height="64" decoding="async"></div>
     </div>
     <div class="itl-row itl-l">
       <div class="itl-txt"><p class="itl-ev">Primer Baile</p><p class="itl-t">8:15 PM</p></div>
       <span class="itl-tick" aria-hidden="true"></span>
-      <div class="itl-ic" aria-hidden="true" data-ico="iconos/baile.png"><img src="iconos/baile.png" alt="" width="64" height="64" decoding="async"></div>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/baile.webp"><img loading="lazy" src="iconos/baile.webp" alt="" width="64" height="64" decoding="async"></div>
     </div>
     <div class="itl-row itl-r">
       <div class="itl-txt"><p class="itl-ev">Cena</p><p class="itl-t">8:30 PM</p></div>
       <span class="itl-tick" aria-hidden="true"></span>
-      <div class="itl-ic" aria-hidden="true" data-ico="iconos/cena.png"><img src="iconos/cena.png" alt="" width="64" height="64" decoding="async"></div>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/cena.webp"><img loading="lazy" src="iconos/cena.webp" alt="" width="64" height="64" decoding="async"></div>
     </div>
     <div class="itl-row itl-l">
       <div class="itl-txt"><p class="itl-ev">Party Time</p><p class="itl-t">9:30 PM</p></div>
       <span class="itl-tick" aria-hidden="true"></span>
-      <div class="itl-ic" aria-hidden="true" data-ico="iconos/fiesta.png"><img src="iconos/fiesta.png" alt="" width="64" height="64" decoding="async"></div>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/fiesta.webp"><img loading="lazy" src="iconos/fiesta.webp" alt="" width="64" height="64" decoding="async"></div>
     </div>
     <div class="itl-row itl-r">
       <div class="itl-txt"><p class="itl-ev">Fin</p><p class="itl-t">2:00 AM</p></div>
       <span class="itl-tick" aria-hidden="true"></span>
-      <div class="itl-ic" aria-hidden="true" data-ico="iconos/fin.png"><img src="iconos/fin.png" alt="" width="64" height="64" decoding="async"></div>
+      <div class="itl-ic" aria-hidden="true" data-ico="iconos/fin.webp"><img loading="lazy" src="iconos/fin.webp" alt="" width="64" height="64" decoding="async"></div>
     </div>
   </div>
 </section>
@@ -3906,8 +3934,8 @@ html[data-theme=negro] body .mn-lang .lang-btn.on{background:#C9B48C !important;
   <h2 class="ttl">Formal con tenis</h2>
   <div class="gline"></div>
   <div class="dc-figs bm-figs">
-    <div class="dc-fig"><img src="dresscode/ella.png?v=4" alt="Ella: vestido largo formal con tenis" width="535" height="1600"></div>
-    <div class="dc-fig"><img src="dresscode/el.png?v=4" alt="Él: traje formal con tenis" width="535" height="1600"></div>
+    <div class="dc-fig"><img loading="lazy" src="dresscode/ella.webp" alt="Ella: vestido largo formal con tenis" width="535" height="1600"></div>
+    <div class="dc-fig"><img loading="lazy" src="dresscode/el.webp" alt="Él: traje formal con tenis" width="535" height="1600"></div>
   </div>
 
   <div class="pa-dc-block">
@@ -4104,13 +4132,13 @@ html[data-theme=negro] body .mn-lang .lang-btn.on{background:#C9B48C !important;
   <div class="gline"></div>
   <div class="sw-wrap">
     <div class="sw-track" id="swTrack" aria-label="Fotos de Bruno y Mafer">
-      <figure class="sw-sl"><img src="fotos/foto04.jpg" alt="Bruno y Mafer · foto 1" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto12.jpg" alt="Bruno y Mafer · foto 2" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto08.jpg" alt="Bruno y Mafer · foto 3" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto06.jpg" alt="Bruno y Mafer · foto 4" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto03.jpg" alt="Bruno y Mafer · foto 5" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto07.jpg" alt="Bruno y Mafer · foto 6" decoding="async"></figure>
-      <figure class="sw-sl"><img src="fotos/foto13.jpg" alt="Bruno y Mafer · foto 7: nuestros perritos" decoding="async"></figure>
+      <figure class="sw-sl"><img data-src="fotos/foto04.webp" alt="Bruno y Mafer · foto 1" decoding="async"></figure>
+      <figure class="sw-sl"><img data-src="fotos/foto12.webp" alt="Bruno y Mafer · foto 2" decoding="async"></figure>
+      <figure class="sw-sl"><img data-src="fotos/foto08.webp" alt="Bruno y Mafer · foto 3" decoding="async"></figure>
+      <figure class="sw-sl"><img data-src="fotos/foto06.webp" alt="Bruno y Mafer · foto 4" decoding="async"></figure>
+      <figure class="sw-sl"><img data-src="fotos/foto03.webp" alt="Bruno y Mafer · foto 5" decoding="async"></figure>
+      <figure class="sw-sl"><img data-src="fotos/foto07.webp" alt="Bruno y Mafer · foto 6" decoding="async"></figure>
+      <figure class="sw-sl"><img data-src="fotos/foto13.webp" alt="Bruno y Mafer · foto 7: nuestros perritos" decoding="async"></figure>
     </div>
     <button class="sw-ar sw-prev" type="button" aria-label="Foto anterior">&larr;</button>
     <button class="sw-ar sw-next" type="button" aria-label="Foto siguiente">&rarr;</button>
@@ -6469,9 +6497,18 @@ function initPadrinos(){
   var sl=[].slice.call(tr.children), cur=-1;
   sl.forEach(function(){ dots.appendChild(document.createElement('i')); });
   var ds=[].slice.call(dots.children);
-  function upd(){ var k=Math.round(tr.scrollLeft/tr.clientWidth); if(k===cur) return; cur=k;
+  function upd(){ var k=Math.round(tr.scrollLeft/tr.clientWidth); if(k===cur) return; cur=k; cerca(k);
     ds.forEach(function(d,j){ d.classList.toggle('on',j===k); }); if(seen) sl[k]&&sl[k].classList.add('on'); }
-  function go(k){ k=(k+sl.length)%sl.length; tr.scrollTo({left:k*tr.clientWidth,behavior:'smooth'}); }
+  function go(k){ k=(k+sl.length)%sl.length; cerca(k); tr.scrollTo({left:k*tr.clientWidth,behavior:'smooth'}); }
+  /* Carga por turnos: la foto visible y sus vecinas primero; las demás, de una en una */
+  var listo=false;
+  function pon(k){ var im=sl[(k+sl.length)%sl.length].querySelector('img'), u=im.getAttribute('data-src'); if(u){ im.removeAttribute('data-src'); im.src=u; } return im; }
+  function cerca(k){ if(listo){ pon(k); pon(k+1); pon(k-1); } }
+  function turno(k){ if(k>=sl.length) return; var im=pon(k), ya=false, sig=function(){ if(!ya){ ya=true; turno(k+1); } };
+    if(im.complete&&im.naturalWidth) sig(); else { im.addEventListener('load',sig,{once:true}); im.addEventListener('error',sig,{once:true}); setTimeout(sig,6000); } }
+  function arranca(){ if(listo) return; listo=true; turno(0); }
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es,o){ if(es[0].isIntersecting){ o.disconnect(); arranca(); } },{rootMargin:'2500px 0px'}).observe(tr);
+  else arranca();
   var seen=false;
   tr.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true});
   tr.parentNode.querySelector('.sw-prev').addEventListener('click',function(){ go(cur-1); });

@@ -7,5 +7,16 @@
       "destination": "https://panel-invitados.vercel.app/subir/boda-bruno-y-mafer",
       "permanent": false
     }
+  ],
+  "headers": [
+    {
+      "source": "/(fotos|dresscode|iconos|fondos|looks|hoteles|logos)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
   ]
 }
